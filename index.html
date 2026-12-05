@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandeep Art &amp; Gifts Studio | Custom Merge Portraits, Digital Oil Paintings &amp; Luxury Gift Frames</title>
+  <meta name="description" content="Order handcrafted custom merge portraits, memorial family art, digital oil paintings, and luxury framed gifts delivered across India. Direct WhatsApp support: +91 96258 91997." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Google Fonts: Editorial Serif + Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-stone-900">
+
+  <!-- Top Announcement Strip -->
+  <div class="bg-stone-950 text-stone-200 text-xs py-2 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>Free Digital Preview Before Printing &bull; Safe Pan-India Delivery</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:+919625891997" class="hover:text-amber-300 transition flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-phone text-[10px] text-amber-400"></i>
+          <span>+91 96258 91997</span>
+        </a>
+        <a href="https://wa.me/919625891997?text=Hello%20Sandeep%20Art%20%26%20Gifts%20Studio!%20I%20want%20to%20enquire%20about%20a%20custom%20portrait%20gift." target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold transition flex items-center gap-1.5">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp Us</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-stone-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-18 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-stone-950 text-amber-400 flex items-center justify-center shadow-sm group-hover:scale-105 transition">
+          <i class="fa-solid fa-gift text-base"></i>
+        </div>
+        <div class="leading-tight">
+          <span class="font-serif-display text-lg sm:text-xl font-bold text-stone-950 block tracking-tight">Sandeep Art &amp; Gifts</span>
+          <span class="text-[10px] uppercase tracking-[0.18em] text-amber-700 font-bold block">Custom Portrait Studio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-stone-600">
+        <a href="#collection" class="hover:text-stone-950 transition">Collection (94)</a>
+        <a href="#custom-order" class="hover:text-stone-950 transition">Custom Order</a>
+        <a href="#how-it-works" class="hover:text-stone-950 transition">How It Works</a>
+        <a href="#reviews" class="hover:text-stone-950 transition">Reviews</a>
+        <a href="#faq" class="hover:text-stone-950 transition">FAQ</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <button type="button" onclick="openDrawer('favorites')" aria-label="Open Saved Favorites" class="relative w-10 h-10 rounded-xl border border-stone-200 hover:border-stone-400 bg-white text-stone-700 flex items-center justify-center transition cursor-pointer">
+          <i class="fa-regular fa-heart text-sm"></i>
+          <span data-fav-badge class="hidden absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-rose-500 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <button type="button" onclick="openDrawer('cart')" aria-label="Open Order Shortlist" class="relative w-10 h-10 rounded-xl border border-stone-200 hover:border-stone-400 bg-white text-stone-700 flex items-center justify-center transition cursor-pointer">
+          <i class="fa-solid fa-bag-shopping text-sm"></i>
+          <span data-cart-badge class="hidden absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-stone-900 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <a href="https://wa.me/919625891997?text=Hello%20Sandeep%20Art%20%26%20Gifts%20Studio!%20I%20would%20like%20to%20order%20a%20custom%20portrait%20gift." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition">
+          <i class="fa-brands fa-whatsapp text-base"></i>
+          <span>Order on WhatsApp</span>
+        </a>
+
+        <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden w-10 h-10 rounded-xl border border-stone-200 text-stone-700 flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-200 px-4 py-4 space-y-2.5">
+      <a href="#collection" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl text-sm font-semibold text-stone-800 hover:bg-stone-100">Collection (94 Designs)</a>
+      <a href="#custom-order" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl text-sm font-semibold text-stone-800 hover:bg-stone-100">Custom Portrait Builder</a>
+      <a href="#how-it-works" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl text-sm font-semibold text-stone-800 hover:bg-stone-100">How It Works</a>
+      <a href="#reviews" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl text-sm font-semibold text-stone-800 hover:bg-stone-100">Customer Reviews</a>
+      <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 px-3 rounded-xl text-sm font-semibold text-stone-800 hover:bg-stone-100">FAQ</a>
+      <a href="https://wa.me/919625891997?text=Hello%20Sandeep%20Art%20%26%20Gifts%20Studio!%20I%20want%20to%20order%20a%20custom%20gift." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full bg-emerald-600 text-white font-bold text-sm py-3 rounded-xl mt-2">
+        <i class="fa-brands fa-whatsapp text-base"></i>
+        <span>Chat on WhatsApp (+91 96258 91997)</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top" class="flex-1">
+
+    <!-- HERO SECTION -->
+    <section class="hero-backdrop border-b border-stone-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Hero Copy -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-amber-200/80 shadow-sm text-xs font-bold text-amber-800">
+              <i class="fa-solid fa-sparkles text-amber-600"></i>
+              <span>Handcrafted Custom Portraits &amp; Memorable Gifts</span>
+            </div>
+
+            <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-[54px] font-bold text-stone-950 leading-[1.08] tracking-tight">
+              Turn Your Precious Photos Into <span class="text-amber-700 italic">Timeless Art</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-xl">
+              Merge separate family photos into one unforgettable portrait, restore old memories into rich digital oil paintings, and gift museum-grade framed artwork — approved by you on WhatsApp before printing.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+              <a href="#collection" class="inline-flex items-center justify-center gap-2 bg-stone-950 hover:bg-stone-800 text-white font-bold text-sm px-7 py-4 rounded-2xl shadow-lg shadow-stone-950/15 transition active:scale-[0.98]">
+                <span>Explore 94 Designs</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+              <a href="https://wa.me/919625891997?text=Hello%20Sandeep%20Art%20%26%20Gifts%20Studio!%20I%20want%20to%20share%20my%20photos%20for%20a%20custom%20portrait." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-7 py-4 rounded-2xl shadow-lg shadow-emerald-600/20 transition active:scale-[0.98]">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Send Photo on WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- Key Studio Metrics -->
+            <div class="grid grid-cols-3 gap-4 pt-5 border-t border-stone-200/80 max-w-lg">
+              <div>
+                <p class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">94+</p>
+                <p class="text-xs text-stone-500 font-medium mt-0.5">Curated Art Styles</p>
+              </div>
+              <div>
+                <p class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">100%</p>
+                <p class="text-xs text-stone-500 font-medium mt-0.5">Preview Approval</p>
+              </div>
+              <div>
+                <p class="font-serif-display text-2xl sm:text-3xl font-bold text-stone-950">India</p>
+                <p class="text-xs text-stone-500 font-medium mt-0.5">Safe Doorstep Delivery</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Artwork Gallery Collage (Real Local Catalog Images) -->
+          <div class="lg:col-span-6">
+            <div class="grid grid-cols-12 gap-3.5 sm:gap-4 items-center">
+              <div class="col-span-7 space-y-3.5 sm:space-y-4">
+                <div class="gallery-frame bg-white p-2 sm:p-2.5 rounded-3xl overflow-hidden cursor-pointer group" onclick="openProductModal(52)">
+                  <div class="aspect-[4/4.6] rounded-2xl overflow-hidden bg-stone-100 relative">
+                    <img src="images/52.jpeg" alt="Custom Family Photo Merge Portrait" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+                    <span class="absolute bottom-2.5 left-2.5 px-3 py-1 rounded-full bg-stone-950/80 text-white text-[11px] font-semibold backdrop-blur-sm">
+                      Photo Merge &bull; #52
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-span-5 space-y-3.5 sm:space-y-4">
+                <div class="gallery-frame bg-white p-2 rounded-2xl overflow-hidden cursor-pointer group" onclick="openProductModal(20)">
+                  <div class="aspect-[4/4.3] rounded-xl overflow-hidden bg-stone-100 relative">
+                    <img src="images/20.jpeg" alt="Couple Studio Portrait" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+                    <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-stone-950/75 text-white text-[10px] font-semibold">
+                      Couple Art &bull; #20
+                    </span>
+                  </div>
+                </div>
+                <div class="gallery-frame bg-white p-2 rounded-2xl overflow-hidden cursor-pointer group" onclick="openProductModal(96)">
+                  <div class="aspect-[4/3.4] rounded-xl overflow-hidden bg-stone-100 relative">
+                    <img src="images/96.jpeg" alt="Framed Family Gift Portrait" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+                    <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-stone-950/75 text-white text-[10px] font-semibold">
+                      Framed &bull; #96
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST HIGHLIGHTS BAR -->
+    <section class="bg-white border-b border-stone-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-paintbrush"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-stone-900">Artist-Crafted Detail</h3>
+              <p class="text-xs text-stone-500 mt-0.5">Natural skin tones, realistic merging &amp; studio lighting.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-stone-900">Approve Before Print</h3>
+              <p class="text-xs text-stone-500 mt-0.5">We send your artwork preview on WhatsApp for free edits.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-stone-100 text-stone-800 flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-box-open"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-stone-900">Safe Gift Packaging</h3>
+              <p class="text-xs text-stone-500 mt-0.5">Multi-layer bubble &amp; corner-protected pan-India shipping.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center shrink-0">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+            </div>
+            <div>
+              <h3 class="text-sm font-bold text-stone-900">Instant Support</h3>
+              <p class="text-xs text-stone-500 mt-0.5">Direct artist chat on +91 96258 91997.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG COLLECTION SECTION -->
+    <section id="collection" class="py-14 sm:py-18">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header & Search -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-amber-700">Signature Portfolio</span>
+            <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-stone-950 mt-1">
+              Explore Our Portrait &amp; Gift Designs
+            </h2>
+            <p class="text-sm text-stone-500 mt-2 max-w-2xl">
+              Browse all 94 real studio styles. Click any artwork to view full-size, select frame size, or tap <strong>Order Now</strong> to send the design code directly on WhatsApp.
+            </p>
+          </div>
+
+          <!-- Search Input -->
+          <div class="w-full lg:w-80 shrink-0">
+            <div class="relative">
+              <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-stone-400 text-sm"></i>
+              <input
+                id="catalog-search"
+                type="search"
+                placeholder="Search code (e.g. #52, oil, merge)..."
+                oninput="handleSearchInput(this.value)"
+                class="w-full bg-white border border-stone-200 focus:border-stone-900 text-sm text-stone-800 placeholder-stone-400 rounded-2xl py-3 pl-11 pr-4 shadow-sm focus:outline-none transition"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-7">
+          <div id="category-filters" class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-1">
+            <!-- Populated by app.js -->
+          </div>
+          <p id="results-count" class="text-xs font-semibold text-stone-500 shrink-0">Showing 24 of 94 custom designs</p>
+        </div>
+
+        <!-- Responsive Product Grid -->
+        <div id="catalog-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5 lg:gap-6">
+          <!-- Populated by app.js -->
+        </div>
+
+        <!-- Pagination Controls -->
+        <div id="load-more-wrap" class="mt-10 flex flex-wrap items-center justify-center gap-3">
+          <button id="load-more-btn" type="button" onclick="loadMoreDesigns()" class="px-7 py-3.5 bg-stone-950 hover:bg-stone-800 text-white text-sm font-bold rounded-2xl shadow-sm transition cursor-pointer">
+            Load More Designs
+          </button>
+          <button id="show-all-btn" type="button" onclick="showAllDesigns()" class="px-6 py-3.5 bg-white hover:bg-stone-100 text-stone-800 border border-stone-300 text-sm font-bold rounded-2xl transition cursor-pointer">
+            Show All 94 Designs
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section id="how-it-works" class="bg-white border-y border-stone-200/80 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-amber-700">Simple 3-Step Process</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-stone-950 mt-1">
+            How Your Custom Portrait Gift Is Made
+          </h2>
+          <p class="text-sm text-stone-500 mt-2">
+            Even if you only have separate or old phone photos, our artists blend them seamlessly into one cherished keepsake.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+          <div class="bg-[#faf8f5] border border-stone-200/80 rounded-3xl p-7 relative">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-2xl bg-stone-950 text-amber-400 font-serif-display text-lg font-bold mb-5">01</span>
+            <h3 class="text-lg font-bold text-stone-950">Pick a Style &amp; Share Photos</h3>
+            <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+              Tap <strong>Order Now</strong> on any design or use the Custom Builder below, then send your photos directly to our WhatsApp <strong>+91 96258 91997</strong>.
+            </p>
+          </div>
+          <div class="bg-[#faf8f5] border border-stone-200/80 rounded-3xl p-7 relative">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-2xl bg-stone-950 text-amber-400 font-serif-display text-lg font-bold mb-5">02</span>
+            <h3 class="text-lg font-bold text-stone-950">Review &amp; Approve Artwork</h3>
+            <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+              Our portrait artists craft your painting or merged photo and share a digital preview on WhatsApp. Request any adjustments until you love it.
+            </p>
+          </div>
+          <div class="bg-[#faf8f5] border border-stone-200/80 rounded-3xl p-7 relative">
+            <span class="inline-flex items-center justify-center w-11 h-11 rounded-2xl bg-stone-950 text-amber-400 font-serif-display text-lg font-bold mb-5">03</span>
+            <h3 class="text-lg font-bold text-stone-950">Premium Framing &amp; Delivery</h3>
+            <p class="text-sm text-stone-600 mt-2 leading-relaxed">
+              Once approved, we print on archival paper, mount in your selected luxury frame, and ship safely across India right to your doorstep.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CUSTOM PORTRAIT BUILDER SECTION -->
+    <section id="custom-order" class="py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-stone-950 text-white rounded-[32px] overflow-hidden shadow-2xl grid lg:grid-cols-12">
+
+          <!-- Left Visual / Info Column -->
+          <div class="lg:col-span-5 p-8 sm:p-10 lg:p-12 flex flex-col justify-between bg-gradient-to-br from-stone-900 via-stone-950 to-amber-950/70">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 border border-amber-400/25 text-xs font-bold uppercase tracking-wider">
+                <i class="fa-solid fa-wand-magic-sparkles text-[10px]"></i> Custom Studio Brief
+              </span>
+              <h2 class="font-serif-display text-3xl sm:text-4xl font-bold mt-4 leading-tight">
+                Have a Special Photo Idea? Build Your Custom Order
+              </h2>
+              <p class="text-sm text-stone-300 mt-3 leading-relaxed">
+                Want to merge late grandparents with family, combine childhood and wedding photos, or gift a royal couple painting? Fill this quick brief and send it straight to our WhatsApp desk.
+              </p>
+            </div>
+
+            <div class="mt-8 space-y-3 pt-6 border-t border-white/10">
+              <div class="flex items-center gap-3 text-sm text-stone-200">
+                <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+                <span>WhatsApp Desk: <strong class="text-white">+91 96258 91997</strong></span>
+              </div>
+              <div class="flex items-center gap-3 text-sm text-stone-300">
+                <i class="fa-solid fa-clock text-amber-400"></i>
+                <span>Fast Response &bull; Daily 9:00 AM – 10:00 PM IST</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Builder Form -->
+          <div class="lg:col-span-7 bg-white text-stone-900 p-7 sm:p-10 lg:p-12">
+            <form onsubmit="handleCustomOrderSubmit(event)" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="builder-name" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Your Name</label>
+                  <input id="builder-name" type="text" placeholder="e.g. Rahul Sharma" required class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition" />
+                </div>
+                <div>
+                  <label for="builder-city" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Delivery City</label>
+                  <input id="builder-city" type="text" placeholder="e.g. Delhi, Mumbai, Jaipur" required class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="builder-style" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Portrait Style</label>
+                  <select id="builder-style" class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition">
+                    <option>Merge Separate Photos into One</option>
+                    <option>Memorial / Tribute Family Portrait</option>
+                    <option>Digital Oil Painting</option>
+                    <option>Royal Couple / Parents Portrait</option>
+                    <option>Luxury Framed Wall Gift</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="builder-people" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Number of People</label>
+                  <select id="builder-people" class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition">
+                    <option>1 Person (Solo Portrait)</option>
+                    <option selected>2 People (Couple / Parent-Child)</option>
+                    <option>3–4 People (Family Portrait)</option>
+                    <option>5+ People (Grand Family Frame)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="builder-size" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Preferred Frame Size</label>
+                  <select id="builder-size" class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition">
+                    <option>8×12 in (Desk / Gift)</option>
+                    <option selected>12×18 in (Most Popular)</option>
+                    <option>16×24 in (Wall Statement)</option>
+                    <option>20×30 in (Royal Large)</option>
+                    <option>Digital Soft Copy Only</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="builder-occasion" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Occasion</label>
+                  <select id="builder-occasion" class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition">
+                    <option>Birthday Gift</option>
+                    <option>Wedding / Anniversary</option>
+                    <option>Parents / Family Surprise</option>
+                    <option>Memorial Keepsake</option>
+                    <option>Housewarming / Festival</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="builder-details" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">Special Instructions (Optional)</label>
+                <textarea id="builder-details" rows="2" placeholder="Outfit colors, background preference, or text to add on frame..." class="w-full px-4 py-3 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-sm focus:outline-none transition resize-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-4 rounded-2xl shadow-lg shadow-emerald-600/20 transition active:scale-[0.99] flex items-center justify-center gap-2.5 cursor-pointer">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Send Custom Brief on WhatsApp (+91 96258 91997)</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+    <section id="reviews" class="bg-white border-y border-stone-200/80 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-11">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-amber-700">Loved Across India</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-stone-950 mt-1">
+            Stories From Happy Families
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-[#faf8f5] border border-stone-200/80 rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-amber-500 text-xs mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "We merged an old photograph of my late grandfather with my parents' wedding anniversary photo. Everyone in the family had tears of joy seeing the frame."
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-200/70 flex items-center justify-between">
+              <div>
+                <p class="text-sm font-bold text-stone-900">Ananya Verma</p>
+                <p class="text-xs text-stone-500">Lucknow &bull; Merge Family Frame</p>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Verified</span>
+            </div>
+          </div>
+
+          <div class="bg-[#faf8f5] border border-stone-200/80 rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-amber-500 text-xs mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "Super smooth WhatsApp process! They sent me two preview revisions before printing and the 16×24 frame arrived packed safely with zero scratches."
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-200/70 flex items-center justify-between">
+              <div>
+                <p class="text-sm font-bold text-stone-900">Karthik Nair</p>
+                <p class="text-xs text-stone-500">Bengaluru &bull; Digital Oil Painting</p>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Verified</span>
+            </div>
+          </div>
+
+          <div class="bg-[#faf8f5] border border-stone-200/80 rounded-3xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-amber-500 text-xs mb-3">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-stone-700 leading-relaxed">
+                "Best anniversary gift I have ever ordered. The oil-painting texture looks truly royal on our living room wall. Highly recommend Sandeep Art &amp; Gifts."
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-stone-200/70 flex items-center justify-between">
+              <div>
+                <p class="text-sm font-bold text-stone-900">Priya &amp; Rohit Mehta</p>
+                <p class="text-xs text-stone-500">Mumbai &bull; Royal Couple Portrait</p>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Verified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="py-14 sm:py-20">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.18em] text-amber-700">Quick Answers</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-stone-950 mt-1">
+            Frequently Asked Questions
+          </h2>
+        </div>
+
+        <div class="space-y-3">
+          <div data-faq-item class="bg-white border border-stone-200 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="text-sm sm:text-base font-bold text-stone-900">Can you combine two or more separate photos into one frame?</span>
+              <i data-faq-icon class="fa-solid fa-chevron-down text-xs text-stone-500 transition-transform duration-200"></i>
+            </button>
+            <div data-faq-answer class="hidden px-5 pb-4 text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3">
+              Yes! Photo merging is our specialty. Simply send the separate photos (even older or low-light pictures) on WhatsApp at <strong>+91 96258 91997</strong> and our artists will blend them naturally with matching lighting and outfits.
+            </div>
+          </div>
+
+          <div data-faq-item class="bg-white border border-stone-200 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="text-sm sm:text-base font-bold text-stone-900">Will I get to see the artwork before you print and frame it?</span>
+              <i data-faq-icon class="fa-solid fa-chevron-down text-xs text-stone-500 transition-transform duration-200"></i>
+            </button>
+            <div data-faq-answer class="hidden px-5 pb-4 text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3">
+              100% yes. We share the digital artwork preview with you on WhatsApp first. Only after your complete approval do we proceed to printing, framing, and dispatch.
+            </div>
+          </div>
+
+          <div data-faq-item class="bg-white border border-stone-200 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="text-sm sm:text-base font-bold text-stone-900">How long does delivery take across India?</span>
+              <i data-faq-icon class="fa-solid fa-chevron-down text-xs text-stone-500 transition-transform duration-200"></i>
+            </button>
+            <div data-faq-answer class="hidden px-5 pb-4 text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3">
+              Digital artwork preview is usually shared within 24–48 hours. Framed prints are safely packaged and delivered across India within 4–7 working days after approval.
+            </div>
+          </div>
+
+          <div data-faq-item class="bg-white border border-stone-200 rounded-2xl overflow-hidden">
+            <button type="button" onclick="toggleFaq(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="text-sm sm:text-base font-bold text-stone-900">How do I place my order?</span>
+              <i data-faq-icon class="fa-solid fa-chevron-down text-xs text-stone-500 transition-transform duration-200"></i>
+            </button>
+            <div data-faq-answer class="hidden px-5 pb-4 text-sm text-stone-600 leading-relaxed border-t border-stone-100 pt-3">
+              Click <strong>Order Now</strong> on any portrait style you like, or message us directly on WhatsApp at <strong>+91 96258 91997</strong> with your design code and photos. We guide you step-by-step.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-stone-950 text-stone-300 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-stone-800">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-xl bg-amber-500 text-stone-950 flex items-center justify-center">
+              <i class="fa-solid fa-gift"></i>
+            </div>
+            <div>
+              <span class="font-serif-display text-xl font-bold text-white block">Sandeep Art &amp; Gifts Studio</span>
+              <span class="text-[10px] uppercase tracking-[0.18em] text-amber-400 font-bold">Custom Portraits &amp; Luxury Frames</span>
+            </div>
+          </div>
+          <p class="text-sm text-stone-400 mt-4 leading-relaxed max-w-sm">
+            Crafting emotional custom merge portraits, digital oil paintings, and ready-to-gift luxury frames delivered safely all over India.
+          </p>
+        </div>
+
+        <div class="md:col-span-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#collection" class="hover:text-amber-300 transition">All 94 Designs</a></li>
+            <li><a href="#custom-order" class="hover:text-amber-300 transition">Custom Portrait Builder</a></li>
+            <li><a href="#how-it-works" class="hover:text-amber-300 transition">How It Works</a></li>
+            <li><a href="#faq" class="hover:text-amber-300 transition">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3.5">Direct Order &amp; Support</h4>
+          <div class="space-y-3 text-sm">
+            <a href="https://wa.me/919625891997?text=Hello%20Sandeep%20Art%20%26%20Gifts%20Studio!%20I%20want%20to%20order%20a%20custom%20portrait." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 text-emerald-400 hover:text-emerald-300 font-semibold transition">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>WhatsApp: +91 96258 91997</span>
+            </a>
+            <a href="tel:+919625891997" class="flex items-center gap-2.5 hover:text-amber-300 transition">
+              <i class="fa-solid fa-phone text-amber-400"></i>
+              <span>Call: +91 96258 91997</span>
+            </a>
+            <p class="flex items-center gap-2.5 text-stone-400">
+              <i class="fa-solid fa-location-dot text-amber-400"></i>
+              <span>Pan-India Doorstep Delivery</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+        <p>&copy; 2026 Sandeep Art &amp; Gifts Studio. All rights reserved.</p>
+        <p>Handcrafted Digital Art &bull; WhatsApp Orders: +91 96258 91997</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP CONCIERGE BUTTON -->
+  <a
+    href="https://wa.me/919625891997?text=Hello%20Sandeep%20Art%20%26%20Gifts%20Studio!%20I%20need%20help%20choosing%20a%20custom%20portrait%20gift."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp +91 96258 91997"
+    class="wa-pulse fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-4 sm:px-5 py-3.5 rounded-full shadow-xl transition active:scale-95"
+  >
+    <i class="fa-brands fa-whatsapp text-xl"></i>
+    <span class="hidden sm:inline">WhatsApp Order</span>
+  </a>
+
+  <!-- PRODUCT QUICK-VIEW & CUSTOMIZER MODAL -->
+  <div id="product-modal" class="hidden fixed inset-0 z-50 bg-stone-950/70 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6" onclick="if(event.target === this) closeProductModal()">
+    <div class="animate-modal-in bg-white rounded-3xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl grid md:grid-cols-12 relative">
+      <button type="button" onclick="closeProductModal()" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white/95 hover:bg-stone-100 text-stone-700 shadow-md flex items-center justify-center transition cursor-pointer">
+        <i class="fa-solid fa-xmark text-base"></i>
+      </button>
+
+      <!-- Left: Full Uncropped Artwork Preview -->
+      <div class="md:col-span-6 bg-stone-100 flex items-center justify-center p-4 sm:p-6 relative min-h-[280px] sm:min-h-[420px]">
+        <img id="modal-img" src="" alt="Custom Portrait Preview" class="max-h-[68vh] w-auto object-contain rounded-2xl shadow-lg" />
+        <button type="button" onclick="toggleModalFavorite()" aria-label="Save to Favorites" class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center hover:scale-105 transition cursor-pointer">
+          <i id="modal-fav-icon" class="fa-regular fa-heart text-stone-600 text-base"></i>
+        </button>
+      </div>
+
+      <!-- Right: Customizer & Order Controls -->
+      <div class="md:col-span-6 p-6 sm:p-7 flex flex-col justify-between gap-5">
+        <div class="space-y-4">
+          <div class="flex items-center gap-2">
+            <span id="modal-code" class="px-2.5 py-1 rounded-full bg-stone-950 text-white text-[11px] font-bold">GFT-05</span>
+            <span id="modal-category" class="text-xs font-bold uppercase tracking-wider text-amber-700">Photo Merge</span>
+          </div>
+
+          <div>
+            <h3 id="modal-title" class="font-serif-display text-2xl font-bold text-stone-950">Portrait Title</h3>
+            <p id="modal-desc" class="text-xs sm:text-sm text-stone-600 mt-1.5 leading-relaxed"></p>
+          </div>
+
+          <!-- Frame Size Selector -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">1. Select Frame Size</label>
+            <div id="modal-sizes" class="grid grid-cols-2 gap-2"></div>
+          </div>
+
+          <!-- Finish / Style Selector -->
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">2. Select Art &amp; Frame Style</label>
+            <div id="modal-finishes" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <!-- Optional Gift Note -->
+          <div>
+            <label for="modal-note" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">3. Gift Note / Customization (Optional)</label>
+            <input id="modal-note" type="text" placeholder="e.g. Merge 2 photos, add 'Happy Anniversary'" class="w-full px-3.5 py-2.5 rounded-xl bg-stone-50 border border-stone-200 focus:border-stone-900 focus:bg-white text-xs sm:text-sm focus:outline-none" />
+          </div>
+
+          <!-- Quantity -->
+          <div class="flex items-center justify-between pt-1">
+            <span class="text-xs font-bold uppercase tracking-wider text-stone-700">Quantity</span>
+            <div class="inline-flex items-center gap-3 bg-stone-100 px-3 py-1.5 rounded-xl">
+              <button type="button" onclick="adjustModalQty(-1)" class="w-7 h-7 rounded-lg bg-white text-stone-700 font-bold shadow-sm hover:bg-stone-50 cursor-pointer">-</button>
+              <span id="modal-qty" class="text-sm font-bold text-stone-900 min-w-[20px] text-center">1</span>
+              <button type="button" onclick="adjustModalQty(1)" class="w-7 h-7 rounded-lg bg-white text-emerald-700 font-bold shadow-sm hover:bg-stone-50 cursor-pointer">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal CTAs -->
+        <div class="space-y-2.5 pt-3 border-t border-stone-100">
+          <button type="button" onclick="modalOrderWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm py-3.5 rounded-2xl shadow-md transition flex items-center justify-center gap-2 cursor-pointer">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Order This Design on WhatsApp</span>
+          </button>
+          <button type="button" onclick="modalAddToShortlist()" class="w-full bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold text-xs sm:text-sm py-3 rounded-2xl transition flex items-center justify-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-bag-shopping text-xs"></i>
+            <span>Add to Shortlist &amp; Keep Browsing</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE-OVER DRAWER (Shortlist Cart & Favorites) -->
+  <div id="side-drawer" class="hidden fixed inset-0 z-50 bg-stone-950/60 backdrop-blur-sm flex justify-end" onclick="if(event.target === this) closeDrawer()">
+    <div class="animate-drawer-in bg-white w-full max-w-md h-full shadow-2xl flex flex-col">
+      <div class="px-5 py-4 border-b border-stone-200 flex items-center justify-between">
+        <div>
+          <h3 id="drawer-title" class="font-serif-display text-xl font-bold text-stone-950">Shortlist</h3>
+          <p id="drawer-subtitle" class="text-xs text-stone-500 mt-0.5"></p>
+        </div>
+        <button type="button" onclick="closeDrawer()" aria-label="Close Panel" class="w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div id="drawer-body" class="flex-1 overflow-y-auto p-5"></div>
+      <div id="drawer-footer" class="p-5 border-t border-stone-200 bg-stone-50/70"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast-notification" class="fixed bottom-6 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none z-50 bg-stone-950 text-white text-xs sm:text-sm font-semibold px-5 py-3 rounded-full shadow-xl transition-all duration-200 flex items-center gap-2">
+    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+    <span id="toast-text">Saved</span>
+  </div>
+
+  <!-- App Script -->
+  <script src="app.js"></script>
+</body>
+</html>

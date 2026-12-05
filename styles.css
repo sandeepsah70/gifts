@@ -1,0 +1,169 @@
+/* ==========================================================================
+   Sandeep Art & Gifts Studio — Luxury Custom Portrait & Gift Store Styles
+   ========================================================================== */
+
+:root {
+  --bg-canvas: #faf8f5;
+  --bg-surface: #ffffff;
+  --bg-warm: #f3ede4;
+  --ink-primary: #1c1917;
+  --ink-secondary: #57534e;
+  --ink-muted: #78716c;
+  --gold-accent: #b8860b;
+  --gold-soft: #d4a64a;
+  --wa-green: #16a34a;
+  --wa-green-hover: #15803d;
+  --border-subtle: rgba(28, 25, 23, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3ede4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7bdb0;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9f9485;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle luxury gallery backdrop gradient */
+.hero-backdrop {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(212, 166, 74, 0.14), transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(22, 163, 74, 0.08), transparent 36%),
+    linear-gradient(180deg, #fbf9f5 0%, #f5efe6 100%);
+}
+
+/* Product Card Styling */
+.product-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 36px -14px rgba(28, 25, 23, 0.14);
+  border-color: rgba(184, 134, 11, 0.35);
+}
+
+.product-card img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.product-card:hover img {
+  transform: scale(1.045);
+}
+
+/* Frame mat effect for showcase collage */
+.gallery-frame {
+  box-shadow:
+    0 24px 48px -18px rgba(28, 25, 23, 0.25),
+    0 0 0 1px rgba(28, 25, 23, 0.06);
+}
+
+/* Category Filter Pills */
+.filter-pill {
+  transition: all 0.2s ease;
+}
+
+.filter-pill.active {
+  background-color: #1c1917;
+  color: #ffffff;
+  border-color: #1c1917;
+  box-shadow: 0 6px 16px -6px rgba(28, 25, 23, 0.4);
+}
+
+/* Option buttons inside quick view / builder */
+.option-chip {
+  transition: all 0.18s ease;
+}
+
+.option-chip.selected {
+  background-color: #1c1917;
+  color: #ffffff;
+  border-color: #1c1917;
+}
+
+/* Modal & Drawer transitions */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalFadeIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-drawer-in {
+  animation: slideInRight 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Floating WhatsApp Pulse */
+@keyframes waPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(22, 163, 74, 0);
+  }
+}
+
+.wa-pulse {
+  animation: waPulse 2.4s infinite;
+}
+
+/* Toast notification */
+.toast-visible {
+  opacity: 1 !important;
+  transform: translate(-50%, 0) !important;
+  pointer-events: auto !important;
+}
