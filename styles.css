@@ -1,19 +1,23 @@
 /* ==========================================================================
-   GiftBasket — Ultra-Luxury Mobile-First Boutique Styles
-   Palette: Deep Obsidian (#0F0D0C), Champagne Gold (#C9A24B), Pearl Ivory (#FAF7F2)
+   GiftBasket (GiftGallery.info) — Luxury Mobile-First Theme
+   Logo-Matched Palette:
+     - Midnight Navy: #122333 / #162A3A
+     - Crimson Red:   #D60C0C / #B30909
+     - Crisp White:   #FFFFFF / Soft Snow #F5F7FA
    ========================================================================== */
 
 :root {
-  --obsidian: #0f0d0c;
-  --espresso: #1c1816;
-  --champagne: #c9a24b;
-  --champagne-light: #e5ca87;
-  --ivory: #faf7f2;
+  --navy-deep: #0e1d2b;
+  --navy: #162a3a;
+  --navy-mid: #1f394e;
+  --crimson: #d60c0c;
+  --crimson-dark: #b10808;
+  --crimson-soft: #fff1f1;
   --surface: #ffffff;
-  --ink: #181412;
-  --ink-muted: #6b625c;
-  --border-gold: rgba(201, 162, 75, 0.28);
-  --border-soft: rgba(24, 20, 18, 0.08);
+  --canvas: #f5f7fa;
+  --ink: #122333;
+  --ink-muted: #5a6b7a;
+  --border-navy: rgba(18, 35, 51, 0.10);
 }
 
 * {
@@ -31,21 +35,20 @@ html, body {
   font-family: 'Cormorant Garamond', Georgia, serif;
 }
 
-/* Ambient luxury outer background when viewed on desktop/tablet */
+/* Deep Midnight Navy ambient outer backdrop on desktop */
 .desktop-stage {
   background:
-    radial-gradient(circle at 20% 15%, rgba(201, 162, 75, 0.16), transparent 45%),
-    radial-gradient(circle at 80% 85%, rgba(201, 162, 75, 0.10), transparent 45%),
-    linear-gradient(160deg, #0b0908 0%, #161210 55%, #0e0c0b 100%);
+    radial-gradient(circle at 18% 15%, rgba(214, 12, 12, 0.16), transparent 44%),
+    radial-gradient(circle at 82% 85%, rgba(22, 42, 58, 0.55), transparent 50%),
+    linear-gradient(155deg, #09131d 0%, #112231 55%, #0a1520 100%);
 }
 
-/* Mobile App Shell */
+/* Mobile-Only App Container */
 .mobile-app-shell {
-  background-color: var(--ivory);
+  background-color: var(--canvas);
   color: var(--ink);
 }
 
-/* Hide scrollbars on horizontal carousels & app scroller */
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -55,47 +58,41 @@ html, body {
   scrollbar-width: none;
 }
 
-/* Luxury Obsidian + Gold Hero Card */
+/* Luxury Navy + Crimson Hero Card */
 .luxury-hero-card {
   background:
-    radial-gradient(circle at 88% 14%, rgba(229, 202, 135, 0.22), transparent 44%),
-    radial-gradient(circle at 10% 92%, rgba(201, 162, 75, 0.14), transparent 40%),
-    linear-gradient(145deg, #161210 0%, #0f0d0c 60%, #201812 100%);
-  border: 1px solid rgba(229, 202, 135, 0.26);
-  box-shadow: 0 20px 44px -18px rgba(15, 13, 12, 0.55);
+    radial-gradient(circle at 90% 15%, rgba(214, 12, 12, 0.28), transparent 46%),
+    radial-gradient(circle at 8% 92%, rgba(214, 12, 12, 0.14), transparent 42%),
+    linear-gradient(145deg, #162a3a 0%, #0f1f2e 60%, #1a2f42 100%);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 20px 42px -18px rgba(14, 29, 43, 0.55);
 }
 
-/* Champagne gold gradient text & button */
-.gold-gradient-text {
-  background: linear-gradient(135deg, #f3deb0 0%, #d4af5a 50%, #f5e4bc 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+/* Crimson Red Primary CTA */
+.crimson-btn {
+  background: linear-gradient(135deg, #e31414 0%, #d60c0c 55%, #b10808 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 22px -10px rgba(214, 12, 12, 0.65);
 }
 
-.gold-btn {
-  background: linear-gradient(135deg, #e5ca87 0%, #c9a24b 55%, #b58b32 100%);
-  color: #14100d;
-  box-shadow: 0 10px 24px -10px rgba(201, 162, 75, 0.65);
-}
-
-.gold-btn:hover {
-  filter: brightness(1.05);
+.crimson-btn:hover {
+  filter: brightness(1.06);
 }
 
 /* Luxury Product Card */
 .gb-card {
   background: #ffffff;
-  border: 1px solid rgba(24, 20, 18, 0.08);
-  box-shadow: 0 6px 20px -12px rgba(24, 20, 18, 0.16);
-  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.25s ease,
-              border-color 0.25s ease;
+  border: 1px solid var(--border-navy);
+  box-shadow: 0 6px 20px -12px rgba(18, 35, 51, 0.16);
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.24s ease,
+              border-color 0.24s ease;
 }
 
 .gb-card:hover {
   transform: translateY(-2px);
-  border-color: rgba(201, 162, 75, 0.45);
-  box-shadow: 0 16px 30px -14px rgba(24, 20, 18, 0.22);
+  border-color: rgba(214, 12, 12, 0.35);
+  box-shadow: 0 16px 28px -14px rgba(18, 35, 51, 0.24);
 }
 
 .gb-card img {
@@ -106,59 +103,49 @@ html, body {
   transform: scale(1.04);
 }
 
-/* Category Pills */
+/* Category Filter Pills */
 .cat-pill {
   transition: all 0.2s ease;
 }
 
 .cat-pill.active {
-  background: #14110f;
-  color: #f3deb0;
-  border-color: #14110f;
-  box-shadow: 0 8px 18px -8px rgba(20, 17, 15, 0.55);
+  background: #122333;
+  color: #ffffff;
+  border-color: #122333;
+  box-shadow: 0 8px 18px -8px rgba(18, 35, 51, 0.5);
 }
 
-/* Option chips in bottom sheet */
+.cat-pill.active i {
+  color: #ff4747;
+}
+
+/* Option Chips inside Bottom Sheet */
 .sheet-chip {
   transition: all 0.18s ease;
 }
 
 .sheet-chip.selected {
-  background: #14110f;
-  color: #f3deb0;
-  border-color: #c9a24b;
+  background: #122333;
+  color: #ffffff;
+  border-color: #d60c0c;
 }
 
-/* Bottom Navigation Bar */
-.bottom-nav {
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-top: 1px solid rgba(24, 20, 18, 0.08);
-  box-shadow: 0 -10px 30px -14px rgba(15, 13, 12, 0.14);
+/* Floating Red WhatsApp Button on Right Side */
+@keyframes redWaPulse {
+  0%, 100% {
+    box-shadow: 0 10px 26px -6px rgba(214, 12, 12, 0.65), 0 0 0 0 rgba(214, 12, 12, 0.45);
+  }
+  50% {
+    box-shadow: 0 10px 26px -6px rgba(214, 12, 12, 0.65), 0 0 0 12px rgba(214, 12, 12, 0);
+  }
 }
 
-.nav-tab {
-  color: #8c827b;
-  transition: color 0.18s ease, transform 0.18s ease;
+.red-wa-fab {
+  background: linear-gradient(145deg, #e61616 0%, #d60c0c 55%, #ab0707 100%);
+  animation: redWaPulse 2.3s infinite;
 }
 
-.nav-tab.active {
-  color: #14110f;
-}
-
-.nav-tab.active .nav-indicator {
-  opacity: 1;
-  transform: scaleX(1);
-}
-
-.nav-indicator {
-  opacity: 0;
-  transform: scaleX(0.3);
-  transition: all 0.22s ease;
-}
-
-/* Bottom Sheet Animation */
+/* Bottom Sheet Slide Animation */
 @keyframes sheetSlideUp {
   from {
     opacity: 0;
@@ -174,7 +161,7 @@ html, body {
   animation: sheetSlideUp 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-/* Toast */
+/* Toast Notification */
 .toast-show {
   opacity: 1 !important;
   transform: translate(-50%, 0) !important;

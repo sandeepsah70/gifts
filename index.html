@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#0f0d0c" />
+  <meta name="theme-color" content="#122333" />
   <title>GiftBasket — Luxury Custom Portraits &amp; Bespoke Gift Frames</title>
-  <meta name="description" content="GiftBasket — Luxury custom merge portraits, royal oil paintings & bespoke framed gifts delivered across India. Direct WhatsApp: +91 96258 91997." />
+  <meta name="description" content="GiftBasket — Luxury custom merge portraits, royal oil paintings & bespoke framed gifts. Order on WhatsApp: +91 96258 91997." />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -13,467 +13,217 @@
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <!-- Luxury Editorial Serif + Clean Sans -->
+  <!-- Luxury Editorial Serif + Modern Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Custom Luxury Styles -->
+  <!-- Custom Logo-Matched Navy & Crimson Styles -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body class="desktop-stage min-h-screen flex items-center justify-center sm:py-5 sm:px-4">
 
   <!-- MOBILE-ONLY LUXURY APP SHELL -->
-  <div class="mobile-app-shell relative w-full max-w-[430px] h-[100dvh] sm:h-[860px] sm:max-h-[92vh] sm:rounded-[36px] sm:shadow-[0_32px_90px_rgba(0,0,0,0.7)] sm:border sm:border-amber-200/20 overflow-hidden flex flex-col">
+  <div class="mobile-app-shell relative w-full max-w-[430px] h-[100dvh] sm:h-[860px] sm:max-h-[92vh] sm:rounded-[36px] sm:shadow-[0_32px_90px_rgba(0,0,0,0.72)] sm:border sm:border-white/15 overflow-hidden flex flex-col">
 
-    <!-- STICKY LUXURY HEADER -->
-    <header class="bg-[#0f0d0c] text-white px-4 pt-3.5 pb-3 shrink-0 z-30 border-b border-amber-200/15">
+    <!-- STICKY PURE WHITE HEADER (Seamlessly Matches Uploaded Logo) -->
+    <header class="bg-white px-4 pt-3 pb-3 shrink-0 z-30 border-b border-slate-200/80 shadow-[0_4px_18px_-12px_rgba(18,35,51,0.18)]">
       <div class="flex items-center justify-between gap-2">
-        <!-- Brand Identity -->
-        <button type="button" onclick="switchTab('shop')" class="flex items-center gap-2.5 text-left cursor-pointer">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 text-stone-950 flex items-center justify-center shadow-md shrink-0">
-            <i class="fa-solid fa-gift text-sm"></i>
-          </div>
-          <div class="leading-none">
-            <span class="font-luxury text-[22px] font-bold tracking-wide gold-gradient-text block">GiftBasket</span>
-            <span class="text-[9px] uppercase tracking-[0.22em] text-stone-400 font-semibold block mt-0.5">Luxury Gift Atelier</span>
-          </div>
+        <!-- Uploaded Brand Logo -->
+        <button type="button" onclick="scrollToTop()" class="flex items-center cursor-pointer focus:outline-none">
+          <img src="images/logo.jpg" alt="GiftBasket Logo" class="h-11 w-auto object-contain" />
         </button>
 
-        <!-- Direct Contact Actions -->
-        <div class="flex items-center gap-2">
-          <a href="tel:+919625891997" aria-label="Call GiftBasket" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/15 border border-white/10 text-amber-300 flex items-center justify-center transition">
+        <!-- Clean Right Actions: Saved, Bag & Call -->
+        <div class="flex items-center gap-1.5">
+          <button type="button" onclick="openListSheet('saved')" aria-label="Saved Favorites" class="relative w-9 h-9 rounded-full bg-slate-100 hover:bg-red-50 text-[#122333] hover:text-[#d60c0c] flex items-center justify-center transition cursor-pointer">
+            <i class="fa-regular fa-heart text-sm"></i>
+            <span id="hdr-saved-badge" class="hidden absolute -top-1 -right-1 min-w-[16px] h-4 px-1 rounded-full bg-[#d60c0c] text-white text-[9px] font-extrabold flex items-center justify-center">0</span>
+          </button>
+
+          <button type="button" onclick="openListSheet('cart')" aria-label="Gift Bag" class="relative w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-[#122333] flex items-center justify-center transition cursor-pointer">
+            <i class="fa-solid fa-bag-shopping text-sm"></i>
+            <span id="hdr-cart-badge" class="hidden absolute -top-1 -right-1 min-w-[16px] h-4 px-1 rounded-full bg-[#122333] text-white text-[9px] font-extrabold flex items-center justify-center">0</span>
+          </button>
+
+          <a href="tel:+919625891997" aria-label="Call +91 96258 91997" class="w-9 h-9 rounded-full bg-[#122333] hover:bg-[#1c354c] text-white flex items-center justify-center shadow-sm transition">
             <i class="fa-solid fa-phone text-xs"></i>
-          </a>
-          <a
-            href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20would%20like%20to%20order%20a%20luxury%20custom%20portrait%20gift."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold px-3 py-2 rounded-full shadow-md transition active:scale-95"
-          >
-            <i class="fa-brands fa-whatsapp text-sm"></i>
-            <span>Chat</span>
           </a>
         </div>
       </div>
 
-      <!-- Compact Luxury Search Bar (Shop Tab) -->
-      <div id="header-search-wrap" class="mt-3">
+      <!-- Compact Luxury Search Bar -->
+      <div class="mt-2.5">
         <div class="relative">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-xs"></i>
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
           <input
             id="mobile-search"
             type="search"
             oninput="handleSearch(this.value)"
             placeholder="Search code (#52), oil painting, merge..."
-            class="w-full bg-white/10 focus:bg-white text-white focus:text-stone-900 placeholder-stone-400 text-xs py-2.5 pl-9 pr-3.5 rounded-full border border-white/10 focus:border-amber-400 focus:outline-none transition"
+            class="w-full bg-slate-100 focus:bg-white text-[#122333] placeholder-slate-400 text-xs py-2.5 pl-9 pr-3.5 rounded-full border border-transparent focus:border-[#d60c0c]/60 focus:outline-none transition"
           />
         </div>
       </div>
     </header>
 
-    <!-- MAIN SCROLLABLE APP BODY -->
-    <main id="app-scroll" class="flex-1 overflow-y-auto hide-scrollbar pb-24">
+    <!-- MAIN SCROLLABLE GALLERY BODY -->
+    <main id="app-scroll" class="flex-1 overflow-y-auto hide-scrollbar pb-10">
+      <div class="px-3.5 pt-3.5 space-y-4">
 
-      <!-- ==================== TAB 1: SHOP ==================== -->
-      <section data-tab-view="shop" class="px-3.5 pt-3.5 space-y-4">
-
-        <!-- Luxury Hero Feature Card -->
+        <!-- LUXURY NAVY & CRIMSON HERO CARD -->
         <div class="luxury-hero-card rounded-[26px] p-4 text-white relative overflow-hidden">
           <div class="flex items-center justify-between gap-3">
             <div class="flex-1 min-w-0">
-              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-300/30 text-amber-200 text-[9px] font-bold uppercase tracking-[0.16em]">
-                <i class="fa-solid fa-crown text-[8px]"></i> Bespoke Atelier
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#d60c0c]/25 border border-[#ff4d4d]/40 text-red-100 text-[9px] font-bold uppercase tracking-[0.16em]">
+                <i class="fa-solid fa-crown text-[8px] text-red-300"></i> Luxury Gifts
               </span>
-              <h1 class="font-luxury text-[28px] leading-[1.06] font-bold mt-2 text-stone-50">
-                Turn Memories Into <span class="gold-gradient-text italic">Royal Art</span>
+              <h1 class="font-luxury text-[28px] leading-[1.06] font-bold mt-2 text-white">
+                Turn Memories Into <span class="text-[#ff4747] italic">Royal Art</span>
               </h1>
-              <p class="text-[11px] text-stone-300 mt-1.5 leading-relaxed">
-                Merge separate family photos, handcrafted oil paintings &amp; framed gifts. Free preview before print.
+              <p class="text-[11px] text-slate-300 mt-1.5 leading-relaxed">
+                Handcrafted merge family portraits, digital oil paintings &amp; bespoke luxury frames.
               </p>
             </div>
 
             <!-- Curated Real Artwork Mini-Stack -->
             <div class="w-[104px] shrink-0 flex flex-col gap-1.5">
-              <div onclick="openProductSheet(52)" class="h-24 rounded-2xl overflow-hidden border border-amber-200/35 shadow-lg cursor-pointer">
+              <div onclick="openProductSheet(52)" class="h-24 rounded-2xl overflow-hidden border border-white/25 shadow-lg cursor-pointer">
                 <img src="images/52.jpeg" alt="Custom Merge Portrait" class="w-full h-full object-cover object-top" />
               </div>
               <div class="grid grid-cols-2 gap-1.5">
-                <div onclick="openProductSheet(20)" class="h-12 rounded-xl overflow-hidden border border-amber-200/30 cursor-pointer">
+                <div onclick="openProductSheet(20)" class="h-12 rounded-xl overflow-hidden border border-white/20 cursor-pointer">
                   <img src="images/20.jpeg" alt="Couple Portrait" class="w-full h-full object-cover object-top" />
                 </div>
-                <div onclick="openProductSheet(96)" class="h-12 rounded-xl overflow-hidden border border-amber-200/30 cursor-pointer">
+                <div onclick="openProductSheet(96)" class="h-12 rounded-xl overflow-hidden border border-white/20 cursor-pointer">
                   <img src="images/96.jpeg" alt="Framed Family Gift" class="w-full h-full object-cover object-top" />
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Hero Action Buttons -->
-          <div class="grid grid-cols-2 gap-2 mt-4">
+          <!-- Single Crisp Crimson CTA -->
+          <div class="mt-4">
             <a
               href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20want%20to%20send%20my%20photos%20for%20a%20custom%20portrait%20gift."
               target="_blank"
               rel="noopener noreferrer"
-              class="gold-btn text-[11px] font-extrabold py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 active:scale-95 transition"
+              class="w-full crimson-btn text-xs font-extrabold py-3 px-4 rounded-xl flex items-center justify-center gap-2 active:scale-[0.98] transition"
             >
-              <i class="fa-brands fa-whatsapp text-sm"></i>
-              <span>Send Photo Now</span>
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Send Photo on WhatsApp</span>
             </a>
-            <button
-              type="button"
-              onclick="switchTab('custom')"
-              class="bg-white/10 hover:bg-white/15 border border-white/15 text-amber-100 text-[11px] font-bold py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 active:scale-95 transition cursor-pointer"
-            >
-              <i class="fa-solid fa-wand-magic-sparkles text-[10px] text-amber-300"></i>
-              <span>Custom Brief</span>
-            </button>
-          </div>
-
-          <!-- Compact Trust Badges -->
-          <div class="grid grid-cols-3 gap-1.5 mt-3.5 pt-3 border-t border-white/10 text-center">
-            <div>
-              <p class="text-[11px] font-bold text-amber-200">94+ Styles</p>
-              <p class="text-[9px] text-stone-400">Curated Gallery</p>
-            </div>
-            <div class="border-x border-white/10">
-              <p class="text-[11px] font-bold text-amber-200">Free Preview</p>
-              <p class="text-[9px] text-stone-400">Before Printing</p>
-            </div>
-            <div>
-              <p class="text-[11px] font-bold text-amber-200">Pan-India</p>
-              <p class="text-[9px] text-stone-400">Safe Delivery</p>
-            </div>
           </div>
         </div>
 
-        <!-- Horizontal Swipeable Categories -->
-        <div>
-          <div id="category-pills" class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-1">
-            <!-- Populated by app.js -->
-          </div>
+        <!-- HORIZONTAL SWIPEABLE CATEGORY PILLS -->
+        <div id="category-pills" class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-0.5">
+          <!-- Populated by app.js -->
         </div>
 
-        <!-- Section Heading + Count -->
-        <div class="flex items-baseline justify-between px-0.5">
-          <div>
-            <h2 class="font-luxury text-2xl font-bold text-stone-950 leading-none">Signature Collection</h2>
-          </div>
-          <span id="catalog-count" class="text-[11px] font-semibold text-stone-500">20 of 94 designs</span>
-        </div>
-
-        <!-- 2-Column Mobile Luxury Grid -->
+        <!-- 2-COLUMN MOBILE LUXURY PRODUCT GRID -->
         <div id="catalog-grid" class="grid grid-cols-2 gap-3">
           <!-- Populated by app.js -->
         </div>
 
-        <!-- Load More / View All Controls -->
-        <div id="catalog-pager" class="pt-2 pb-2 flex items-center justify-center gap-2.5">
-          <button id="btn-load-more" type="button" onclick="loadMore()" class="flex-1 py-3 rounded-2xl bg-stone-950 text-amber-200 text-xs font-bold shadow-md active:scale-95 transition cursor-pointer">
+        <!-- LOAD MORE / VIEW ALL CONTROLS -->
+        <div id="catalog-pager" class="pt-1 pb-2 flex items-center justify-center gap-2.5">
+          <button id="btn-load-more" type="button" onclick="loadMore()" class="flex-1 py-3 rounded-2xl bg-[#122333] hover:bg-[#1a3147] text-white text-xs font-bold shadow-md active:scale-95 transition cursor-pointer">
             Load 20 More
           </button>
-          <button id="btn-show-all" type="button" onclick="showAll()" class="py-3 px-4 rounded-2xl bg-white border border-stone-300 text-stone-800 text-xs font-bold active:scale-95 transition cursor-pointer">
+          <button id="btn-show-all" type="button" onclick="showAll()" class="py-3 px-4 rounded-2xl bg-white border border-slate-300 text-[#122333] text-xs font-bold active:scale-95 transition cursor-pointer">
             View All (94)
           </button>
         </div>
 
-        <!-- Mini Luxury Footer inside Shop -->
-        <div class="bg-stone-950 text-stone-300 rounded-3xl p-4 text-center space-y-2 border border-amber-200/15">
-          <p class="font-luxury text-xl font-bold gold-gradient-text">GiftBasket</p>
-          <p class="text-[11px] text-stone-400">Handcrafted Merge Portraits &amp; Luxury Gift Frames</p>
-          <a href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20want%20to%20order%20a%20gift." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-400">
-            <i class="fa-brands fa-whatsapp"></i>
+        <!-- COMPACT LUXURY NAVY FOOTER -->
+        <footer class="bg-[#122333] text-slate-300 rounded-3xl p-4 text-center space-y-2 border border-white/10">
+          <div class="inline-block bg-white px-3.5 py-1.5 rounded-2xl shadow-sm">
+            <img src="images/logo.jpg" alt="GiftBasket" class="h-8 w-auto object-contain mx-auto" />
+          </div>
+          <p class="text-[11px] text-slate-300">Luxury Custom Portraits &amp; Framed Gifts</p>
+          <a href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20want%20to%20order%20a%20gift." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#ff5252]">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
             <span>WhatsApp: +91 96258 91997</span>
           </a>
-        </div>
+        </footer>
 
-      </section>
-
-      <!-- ==================== TAB 2: CUSTOM ORDER BUILDER ==================== -->
-      <section data-tab-view="custom" class="hidden px-4 pt-4 space-y-4">
-        <div class="luxury-hero-card rounded-3xl p-5 text-white">
-          <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-300/30 text-amber-200 text-[9px] font-bold uppercase tracking-widest">
-            <i class="fa-solid fa-wand-magic-sparkles text-[8px]"></i> Tailor-Made
-          </span>
-          <h2 class="font-luxury text-3xl font-bold mt-2">Custom Portrait Builder</h2>
-          <p class="text-xs text-stone-300 mt-1 leading-relaxed">
-            Want to combine separate photos or design a royal memorial frame? Fill this 30-second brief and send directly to our artist desk.
-          </p>
-        </div>
-
-        <form onsubmit="submitCustomBrief(event)" class="bg-white rounded-3xl border border-stone-200/80 p-4 space-y-3.5 shadow-sm">
-          <div>
-            <label for="c-name" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Your Name</label>
-            <input id="c-name" type="text" required placeholder="e.g. Sandeep Kumar" class="w-full px-3.5 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900 focus:bg-white" />
-          </div>
-          <div>
-            <label for="c-city" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Delivery City</label>
-            <input id="c-city" type="text" required placeholder="e.g. Delhi, Mumbai, Patna" class="w-full px-3.5 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900 focus:bg-white" />
-          </div>
-          <div class="grid grid-cols-2 gap-2.5">
-            <div>
-              <label for="c-style" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Art Style</label>
-              <select id="c-style" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900">
-                <option>Merge Separate Photos</option>
-                <option>Digital Oil Painting</option>
-                <option>Memorial Tribute Art</option>
-                <option>Royal Couple Portrait</option>
-                <option>Luxury Framed Gift</option>
-              </select>
-            </div>
-            <div>
-              <label for="c-people" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">People Count</label>
-              <select id="c-people" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900">
-                <option>1 Person</option>
-                <option selected>2 People</option>
-                <option>3–4 Family</option>
-                <option>5+ Grand Family</option>
-              </select>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2.5">
-            <div>
-              <label for="c-size" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Frame Size</label>
-              <select id="c-size" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900">
-                <option>8×12 in (Desk)</option>
-                <option selected>12×18 in (Popular)</option>
-                <option>16×24 in (Wall)</option>
-                <option>20×30 in (Royal)</option>
-                <option>Digital Copy Only</option>
-              </select>
-            </div>
-            <div>
-              <label for="c-occasion" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Occasion</label>
-              <select id="c-occasion" class="w-full px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900">
-                <option>Birthday Gift</option>
-                <option>Anniversary / Wedding</option>
-                <option>Parents Surprise</option>
-                <option>Memorial Keepsake</option>
-                <option>Housewarming</option>
-              </select>
-            </div>
-          </div>
-          <div>
-            <label for="c-note" class="block text-[10px] font-bold uppercase tracking-wider text-stone-500 mb-1">Special Note (Optional)</label>
-            <textarea id="c-note" rows="2" placeholder="Outfit colors, background idea, or text on frame..." class="w-full px-3.5 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-xs font-medium focus:outline-none focus:border-stone-900 focus:bg-white resize-none"></textarea>
-          </div>
-          <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-3.5 rounded-xl shadow-md flex items-center justify-center gap-2 active:scale-[0.99] transition cursor-pointer">
-            <i class="fa-brands fa-whatsapp text-base"></i>
-            <span>Send Brief on WhatsApp (+91 96258 91997)</span>
-          </button>
-        </form>
-      </section>
-
-      <!-- ==================== TAB 3: CART / GIFT BAG ==================== -->
-      <section data-tab-view="cart" class="hidden px-4 pt-4 space-y-4">
-        <div>
-          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-amber-700">Order Shortlist</span>
-          <h2 class="font-luxury text-3xl font-bold text-stone-950 leading-tight">Your Gift Bag</h2>
-        </div>
-        <div id="cart-list" class="space-y-3"></div>
-        <div id="cart-actions"></div>
-      </section>
-
-      <!-- ==================== TAB 4: SAVED FAVORITES ==================== -->
-      <section data-tab-view="saved" class="hidden px-4 pt-4 space-y-4">
-        <div>
-          <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-amber-700">Your Wishlist</span>
-          <h2 class="font-luxury text-3xl font-bold text-stone-950 leading-tight">Saved Favorites</h2>
-        </div>
-        <div id="saved-grid" class="grid grid-cols-2 gap-3"></div>
-      </section>
-
-      <!-- ==================== TAB 5: CONCIERGE / SUPPORT ==================== -->
-      <section data-tab-view="concierge" class="hidden px-4 pt-4 space-y-4">
-        <div class="luxury-hero-card rounded-3xl p-5 text-white space-y-3">
-          <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-300 to-amber-600 text-stone-950 flex items-center justify-center">
-              <i class="fa-solid fa-headset text-base"></i>
-            </div>
-            <div>
-              <h2 class="font-luxury text-2xl font-bold leading-none">GiftBasket Concierge</h2>
-              <p class="text-[11px] text-amber-200 mt-0.5">Direct Artist Support &bull; 9 AM – 10 PM</p>
-            </div>
-          </div>
-          <div class="grid grid-cols-2 gap-2 pt-1">
-            <a href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20need%20help%20with%20an%20order." target="_blank" rel="noopener noreferrer" class="bg-emerald-600 text-white text-xs font-bold py-3 rounded-xl flex items-center justify-center gap-1.5">
-              <i class="fa-brands fa-whatsapp text-sm"></i>
-              <span>WhatsApp</span>
-            </a>
-            <a href="tel:+919625891997" class="gold-btn text-xs font-extrabold py-3 rounded-xl flex items-center justify-center gap-1.5">
-              <i class="fa-solid fa-phone text-xs"></i>
-              <span>Call Now</span>
-            </a>
-          </div>
-          <p class="text-center text-[11px] text-stone-300">Official Number: <strong class="text-white">+91 96258 91997</strong></p>
-        </div>
-
-        <!-- 3-Step Process -->
-        <div class="bg-white rounded-3xl border border-stone-200/80 p-4 space-y-3">
-          <h3 class="font-luxury text-xl font-bold text-stone-950">How GiftBasket Works</h3>
-          <div class="flex gap-3 items-start">
-            <span class="w-7 h-7 rounded-xl bg-stone-950 text-amber-300 text-[11px] font-bold flex items-center justify-center shrink-0">01</span>
-            <div>
-              <p class="text-xs font-bold text-stone-900">Choose Style &amp; Send Photos</p>
-              <p class="text-[11px] text-stone-500 mt-0.5">Tap Order Now on any design and send photos to +91 96258 91997.</p>
-            </div>
-          </div>
-          <div class="flex gap-3 items-start">
-            <span class="w-7 h-7 rounded-xl bg-stone-950 text-amber-300 text-[11px] font-bold flex items-center justify-center shrink-0">02</span>
-            <div>
-              <p class="text-xs font-bold text-stone-900">Approve Free Digital Preview</p>
-              <p class="text-[11px] text-stone-500 mt-0.5">Review your artwork on WhatsApp and request edits until 100% satisfied.</p>
-            </div>
-          </div>
-          <div class="flex gap-3 items-start">
-            <span class="w-7 h-7 rounded-xl bg-stone-950 text-amber-300 text-[11px] font-bold flex items-center justify-center shrink-0">03</span>
-            <div>
-              <p class="text-xs font-bold text-stone-900">Luxury Framing &amp; Pan-India Delivery</p>
-              <p class="text-[11px] text-stone-500 mt-0.5">Safely bubble-wrapped &amp; delivered to your doorstep in 4–7 working days.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- FAQ Accordion -->
-        <div class="space-y-2">
-          <h3 class="font-luxury text-xl font-bold text-stone-950 px-1">Quick Answers</h3>
-
-          <div data-faq class="bg-white border border-stone-200/80 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-2 cursor-pointer">
-              <span class="text-xs font-bold text-stone-900">Can you merge separate old photos into one?</span>
-              <i data-faq-icon class="fa-solid fa-chevron-down text-[10px] text-stone-400 transition-transform"></i>
-            </button>
-            <div data-faq-body class="hidden px-4 pb-3 text-[11px] text-stone-600 leading-relaxed border-t border-stone-100 pt-2">
-              Yes! Send your separate or old photos on WhatsApp (+91 96258 91997) and our artists seamlessly blend them into one realistic framed portrait.
-            </div>
-          </div>
-
-          <div data-faq class="bg-white border border-stone-200/80 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-2 cursor-pointer">
-              <span class="text-xs font-bold text-stone-900">Will I see a preview before framing?</span>
-              <i data-faq-icon class="fa-solid fa-chevron-down text-[10px] text-stone-400 transition-transform"></i>
-            </button>
-            <div data-faq-body class="hidden px-4 pb-3 text-[11px] text-stone-600 leading-relaxed border-t border-stone-100 pt-2">
-              Always! We share your digital artwork preview on WhatsApp within 24–48 hours and only print after your approval.
-            </div>
-          </div>
-
-          <div data-faq class="bg-white border border-stone-200/80 rounded-2xl overflow-hidden">
-            <button type="button" onclick="toggleFaq(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-2 cursor-pointer">
-              <span class="text-xs font-bold text-stone-900">Do you deliver all over India?</span>
-              <i data-faq-icon class="fa-solid fa-chevron-down text-[10px] text-stone-400 transition-transform"></i>
-            </button>
-            <div data-faq-body class="hidden px-4 pb-3 text-[11px] text-stone-600 leading-relaxed border-t border-stone-100 pt-2">
-              Yes, we offer safe corner-protected gift packaging and pan-India doorstep courier delivery.
-            </div>
-          </div>
-        </div>
-      </section>
-
+      </div>
     </main>
 
-    <!-- BOTTOM MOBILE APP NAVIGATION BAR -->
-    <nav class="bottom-nav absolute bottom-0 inset-x-0 z-30 px-2 pt-2 pb-2.5 grid grid-cols-5 items-center">
-      <button type="button" data-nav-btn="shop" onclick="switchTab('shop')" class="nav-tab active flex flex-col items-center gap-0.5 py-1 relative cursor-pointer">
-        <i class="fa-solid fa-store text-base"></i>
-        <span class="text-[10px] font-bold">Shop</span>
-        <span class="nav-indicator w-5 h-0.5 rounded-full bg-amber-600 mt-0.5"></span>
-      </button>
+    <!-- SIDE FLOATING RED WHATSAPP ICON -->
+    <a
+      href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20want%20to%20order%20a%20luxury%20custom%20gift."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Order on WhatsApp +91 96258 91997"
+      class="red-wa-fab absolute right-3.5 bottom-5 z-40 w-14 h-14 rounded-full text-white flex items-center justify-center active:scale-90 transition"
+    >
+      <i class="fa-brands fa-whatsapp text-[28px]"></i>
+    </a>
 
-      <button type="button" data-nav-btn="custom" onclick="switchTab('custom')" class="nav-tab flex flex-col items-center gap-0.5 py-1 relative cursor-pointer">
-        <i class="fa-solid fa-wand-magic-sparkles text-base"></i>
-        <span class="text-[10px] font-bold">Custom</span>
-        <span class="nav-indicator w-5 h-0.5 rounded-full bg-amber-600 mt-0.5"></span>
-      </button>
-
-      <button type="button" data-nav-btn="cart" onclick="switchTab('cart')" class="nav-tab flex flex-col items-center gap-0.5 py-1 relative cursor-pointer">
-        <div class="relative">
-          <i class="fa-solid fa-bag-shopping text-base"></i>
-          <span id="nav-cart-badge" class="hidden absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-stone-950 text-amber-300 text-[9px] font-extrabold flex items-center justify-center">0</span>
-        </div>
-        <span class="text-[10px] font-bold">Bag</span>
-        <span class="nav-indicator w-5 h-0.5 rounded-full bg-amber-600 mt-0.5"></span>
-      </button>
-
-      <button type="button" data-nav-btn="saved" onclick="switchTab('saved')" class="nav-tab flex flex-col items-center gap-0.5 py-1 relative cursor-pointer">
-        <div class="relative">
-          <i class="fa-regular fa-heart text-base"></i>
-          <span id="nav-saved-badge" class="hidden absolute -top-1.5 -right-2.5 min-w-[16px] h-4 px-1 rounded-full bg-rose-500 text-white text-[9px] font-extrabold flex items-center justify-center">0</span>
-        </div>
-        <span class="text-[10px] font-bold">Saved</span>
-        <span class="nav-indicator w-5 h-0.5 rounded-full bg-amber-600 mt-0.5"></span>
-      </button>
-
-      <button type="button" data-nav-btn="concierge" onclick="switchTab('concierge')" class="nav-tab flex flex-col items-center gap-0.5 py-1 relative cursor-pointer">
-        <i class="fa-solid fa-headset text-base"></i>
-        <span class="text-[10px] font-bold">Help</span>
-        <span class="nav-indicator w-5 h-0.5 rounded-full bg-amber-600 mt-0.5"></span>
-      </button>
-    </nav>
-
-    <!-- LUXURY BOTTOM SHEET: QUICK-VIEW & CUSTOMIZER -->
-    <div id="product-sheet" class="hidden absolute inset-0 z-50 bg-stone-950/70 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeProductSheet()">
+    <!-- BOTTOM SHEET: PRODUCT QUICK-VIEW & CUSTOMIZER -->
+    <div id="product-sheet" class="hidden absolute inset-0 z-50 bg-[#0c1824]/75 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeProductSheet()">
       <div class="animate-sheet-up bg-white rounded-t-[30px] max-h-[90%] overflow-y-auto hide-scrollbar p-4 pb-5 relative shadow-2xl">
-        <!-- Drag Handle -->
-        <div class="w-10 h-1 rounded-full bg-stone-300 mx-auto mb-3"></div>
+        <div class="w-10 h-1 rounded-full bg-slate-300 mx-auto mb-3"></div>
 
-        <button type="button" onclick="closeProductSheet()" aria-label="Close" class="absolute top-3.5 right-4 w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center cursor-pointer">
+        <button type="button" onclick="closeProductSheet()" aria-label="Close" class="absolute top-3.5 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-[#122333] flex items-center justify-center cursor-pointer">
           <i class="fa-solid fa-xmark text-sm"></i>
         </button>
 
         <!-- Full Uncropped Artwork -->
-        <div class="w-full h-60 rounded-2xl bg-stone-100 overflow-hidden flex items-center justify-center relative p-2">
+        <div class="w-full h-60 rounded-2xl bg-slate-100 overflow-hidden flex items-center justify-center relative p-2">
           <img id="sheet-img" src="" alt="GiftBasket Artwork" class="max-h-full max-w-full object-contain rounded-xl shadow" />
           <button type="button" onclick="toggleSheetFavorite()" aria-label="Save Favorite" class="absolute bottom-2.5 right-2.5 w-9 h-9 rounded-full bg-white shadow-md flex items-center justify-center cursor-pointer">
-            <i id="sheet-fav-icon" class="fa-regular fa-heart text-stone-600 text-sm"></i>
+            <i id="sheet-fav-icon" class="fa-regular fa-heart text-[#122333]/70 text-sm"></i>
           </button>
         </div>
 
         <!-- Product Meta -->
         <div class="mt-3.5">
           <div class="flex items-center gap-2">
-            <span id="sheet-code" class="px-2.5 py-0.5 rounded-full bg-stone-950 text-amber-200 text-[10px] font-bold">GB-05</span>
-            <span id="sheet-cat" class="text-[10px] font-bold uppercase tracking-widest text-amber-700">Photo Merge</span>
+            <span id="sheet-code" class="px-2.5 py-0.5 rounded-full bg-[#122333] text-white text-[10px] font-bold">GB-05</span>
+            <span id="sheet-cat" class="text-[10px] font-bold uppercase tracking-widest text-[#d60c0c]">Photo Merge</span>
           </div>
-          <h3 id="sheet-title" class="font-luxury text-2xl font-bold text-stone-950 mt-1">Portrait Gift</h3>
-          <p id="sheet-desc" class="text-[11px] text-stone-500 mt-1 leading-relaxed"></p>
+          <h3 id="sheet-title" class="font-luxury text-2xl font-bold text-[#122333] mt-1">Portrait Gift</h3>
+          <p id="sheet-desc" class="text-[11px] text-slate-500 mt-1 leading-relaxed"></p>
         </div>
 
         <!-- Frame Size -->
         <div class="mt-4">
-          <p class="text-[10px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">1. Select Frame Size</p>
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">1. Select Frame Size</p>
           <div id="sheet-sizes" class="grid grid-cols-2 gap-1.5"></div>
         </div>
 
         <!-- Art Finish -->
         <div class="mt-3.5">
-          <p class="text-[10px] font-bold uppercase tracking-wider text-stone-600 mb-1.5">2. Select Finish</p>
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">2. Select Finish</p>
           <div id="sheet-finishes" class="flex flex-wrap gap-1.5"></div>
         </div>
 
         <!-- Custom Note -->
         <div class="mt-3.5">
-          <label for="sheet-note" class="block text-[10px] font-bold uppercase tracking-wider text-stone-600 mb-1">3. Gift Note / Instructions (Optional)</label>
-          <input id="sheet-note" type="text" placeholder="e.g. Merge 2 photos, add 'Happy Anniversary'" class="w-full px-3 py-2 rounded-xl bg-stone-50 border border-stone-200 text-xs focus:outline-none focus:border-stone-900 focus:bg-white" />
+          <label for="sheet-note" class="block text-[10px] font-bold uppercase tracking-wider text-slate-600 mb-1">3. Gift Note / Instructions (Optional)</label>
+          <input id="sheet-note" type="text" placeholder="e.g. Merge 2 photos, add 'Happy Anniversary'" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-200 text-xs focus:outline-none focus:border-[#122333] focus:bg-white" />
         </div>
 
         <!-- Quantity -->
-        <div class="flex items-center justify-between mt-3.5 pt-3 border-t border-stone-100">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-stone-600">Quantity</span>
-          <div class="inline-flex items-center gap-3 bg-stone-100 px-2.5 py-1 rounded-xl">
-            <button type="button" onclick="stepSheetQty(-1)" class="w-6 h-6 rounded-lg bg-white text-stone-700 font-bold text-xs shadow-sm cursor-pointer">-</button>
-            <span id="sheet-qty" class="text-xs font-bold text-stone-900 min-w-[18px] text-center">1</span>
-            <button type="button" onclick="stepSheetQty(1)" class="w-6 h-6 rounded-lg bg-stone-950 text-amber-200 font-bold text-xs shadow-sm cursor-pointer">+</button>
+        <div class="flex items-center justify-between mt-3.5 pt-3 border-t border-slate-100">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Quantity</span>
+          <div class="inline-flex items-center gap-3 bg-slate-100 px-2.5 py-1 rounded-xl">
+            <button type="button" onclick="stepSheetQty(-1)" class="w-6 h-6 rounded-lg bg-white text-[#122333] font-bold text-xs shadow-sm cursor-pointer">-</button>
+            <span id="sheet-qty" class="text-xs font-bold text-[#122333] min-w-[18px] text-center">1</span>
+            <button type="button" onclick="stepSheetQty(1)" class="w-6 h-6 rounded-lg bg-[#122333] text-white font-bold text-xs shadow-sm cursor-pointer">+</button>
           </div>
         </div>
 
         <!-- Action Buttons -->
         <div class="grid grid-cols-1 gap-2 mt-4">
-          <button type="button" onclick="sheetOrderWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs py-3.5 rounded-xl shadow-md flex items-center justify-center gap-2 active:scale-[0.99] transition cursor-pointer">
+          <button type="button" onclick="sheetOrderWhatsApp()" class="w-full crimson-btn font-bold text-xs py-3.5 rounded-xl flex items-center justify-center gap-2 active:scale-[0.99] transition cursor-pointer">
             <i class="fa-brands fa-whatsapp text-base"></i>
             <span>Order Now on WhatsApp</span>
           </button>
-          <button type="button" onclick="sheetAddToCart()" class="w-full bg-stone-950 hover:bg-stone-800 text-amber-200 font-bold text-xs py-3 rounded-xl flex items-center justify-center gap-1.5 active:scale-[0.99] transition cursor-pointer">
+          <button type="button" onclick="sheetAddToCart()" class="w-full bg-[#122333] hover:bg-[#1a3147] text-white font-bold text-xs py-3 rounded-xl flex items-center justify-center gap-1.5 active:scale-[0.99] transition cursor-pointer">
             <i class="fa-solid fa-bag-shopping text-[11px]"></i>
             <span>Add to Gift Bag</span>
           </button>
@@ -481,15 +231,29 @@
       </div>
     </div>
 
+    <!-- BOTTOM SHEET: BAG & SAVED FAVORITES -->
+    <div id="list-sheet" class="hidden absolute inset-0 z-50 bg-[#0c1824]/75 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeListSheet()">
+      <div class="animate-sheet-up bg-white rounded-t-[30px] max-h-[85%] flex flex-col shadow-2xl overflow-hidden">
+        <div class="px-4 pt-3 pb-3 border-b border-slate-200 flex items-center justify-between">
+          <h3 id="list-sheet-title" class="font-luxury text-2xl font-bold text-[#122333]">Your Gift Bag</h3>
+          <button type="button" onclick="closeListSheet()" aria-label="Close" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-[#122333] flex items-center justify-center cursor-pointer">
+            <i class="fa-solid fa-xmark text-sm"></i>
+          </button>
+        </div>
+        <div id="list-sheet-body" class="flex-1 overflow-y-auto hide-scrollbar p-4"></div>
+        <div id="list-sheet-footer" class="p-4 border-t border-slate-100 bg-slate-50/70 empty:hidden"></div>
+      </div>
+    </div>
+
     <!-- APP TOAST -->
-    <div id="app-toast" class="absolute bottom-20 left-1/2 -translate-x-1/2 translate-y-3 opacity-0 pointer-events-none z-50 bg-stone-950 text-amber-100 border border-amber-300/25 text-[11px] font-semibold px-4 py-2 rounded-full shadow-xl transition-all duration-200 flex items-center gap-1.5 whitespace-nowrap">
-      <i class="fa-solid fa-circle-check text-emerald-400"></i>
+    <div id="app-toast" class="absolute bottom-6 left-1/2 -translate-x-1/2 translate-y-3 opacity-0 pointer-events-none z-50 bg-[#122333] text-white border border-white/15 text-[11px] font-semibold px-4 py-2 rounded-full shadow-xl transition-all duration-200 flex items-center gap-1.5 whitespace-nowrap">
+      <i class="fa-solid fa-circle-check text-[#ff4747]"></i>
       <span id="app-toast-text">Saved</span>
     </div>
 
   </div>
 
-  <!-- App Logic -->
+  <!-- App Script -->
   <script src="app.js"></script>
 </body>
 </html>
