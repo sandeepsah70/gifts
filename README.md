@@ -3,7 +3,7 @@
 Mobile-first luxury custom portrait & bespoke gift storefront with direct WhatsApp ordering (`+91 96258 91997`).
 
 ## Live URL
-https://sandeepsah70.github.io/gifts/
+https://www.app.giftsbasket.online/
 
 ## Highlights
 - **Mobile-First Luxury Boutique App UI** (Obsidian, Champagne Gold & Pearl Ivory palette)

@@ -130,19 +130,19 @@ html, body {
   border-color: #d60c0c;
 }
 
-/* Floating Red WhatsApp Button on Right Side */
-@keyframes redWaPulse {
+/* Floating Authentic WhatsApp Green Button on Right Side */
+@keyframes waGreenPulse {
   0%, 100% {
-    box-shadow: 0 10px 26px -6px rgba(214, 12, 12, 0.65), 0 0 0 0 rgba(214, 12, 12, 0.45);
+    box-shadow: 0 10px 26px -6px rgba(18, 140, 126, 0.65), 0 0 0 0 rgba(37, 211, 102, 0.5);
   }
   50% {
-    box-shadow: 0 10px 26px -6px rgba(214, 12, 12, 0.65), 0 0 0 12px rgba(214, 12, 12, 0);
+    box-shadow: 0 10px 26px -6px rgba(18, 140, 126, 0.65), 0 0 0 12px rgba(37, 211, 102, 0);
   }
 }
 
-.red-wa-fab {
-  background: linear-gradient(145deg, #e61616 0%, #d60c0c 55%, #ab0707 100%);
-  animation: redWaPulse 2.3s infinite;
+.wa-fab {
+  background: linear-gradient(145deg, #25d366 0%, #1ebe5d 55%, #128c7e 100%);
+  animation: waGreenPulse 2.3s infinite;
 }
 
 /* Bottom Sheet Slide Animation */

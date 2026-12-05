@@ -5,7 +5,7 @@
 
 const WHATSAPP_NUMBER = '919625891997';
 const BRAND_NAME = 'GiftBasket';
-const SITE_BASE_URL = 'https://sandeepsah70.github.io/gifts';
+const SITE_BASE_URL = 'https://www.app.giftsbasket.online';
 
 function getPublicImageUrl(imagePath) {
   return `${SITE_BASE_URL}/${imagePath.replace(/^\/+/, '')}`;
