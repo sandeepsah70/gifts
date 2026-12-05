@@ -5,6 +5,11 @@
 
 const WHATSAPP_NUMBER = '919625891997';
 const BRAND_NAME = 'GiftBasket';
+const SITE_BASE_URL = 'https://sandeepsah70.github.io/gifts';
+
+function getPublicImageUrl(imagePath) {
+  return `${SITE_BASE_URL}/${imagePath.replace(/^\/+/, '')}`;
+}
 
 // All 94 verified catalog images (5..99 excluding missing 88)
 const IMAGE_IDS = [
@@ -95,8 +100,6 @@ const PRODUCTS = IMAGE_IDS.map((id) => {
 // ==========================================================================
 const state = {
   activeCategory: 'all',
-  searchQuery: '',
-  visibleCount: 20,
   favorites: loadStorage('giftbasket_favs', []),
   cart: loadStorage('giftbasket_cart', []),
   modalProduct: null,
@@ -167,47 +170,28 @@ function renderCategories() {
 }
 
 function getFilteredProducts() {
-  const q = state.searchQuery.trim().toLowerCase();
-  return PRODUCTS.filter((p) => {
-    const matchCat =
-      state.activeCategory === 'all' ||
-      (state.activeCategory === 'bestseller' ? p.isBestseller : p.category === state.activeCategory);
-    if (!matchCat) return false;
-    if (!q) return true;
-    return p.tags.toLowerCase().includes(q) || p.title.toLowerCase().includes(q);
-  });
+  return PRODUCTS.filter((p) => (
+    state.activeCategory === 'all' ||
+    (state.activeCategory === 'bestseller' ? p.isBestseller : p.category === state.activeCategory)
+  ));
 }
 
 function renderCatalog() {
   const grid = document.getElementById('catalog-grid');
-  const pager = document.getElementById('catalog-pager');
-  const loadBtn = document.getElementById('btn-load-more');
-  const allBtn = document.getElementById('btn-show-all');
   if (!grid) return;
 
   const filtered = getFilteredProducts();
-  const visible = filtered.slice(0, state.visibleCount);
 
-  if (filtered.length === 0) {
-    grid.innerHTML = `
-      <div class="col-span-2 bg-white rounded-3xl border border-slate-200 p-8 text-center">
-        <div class="w-12 h-12 mx-auto rounded-2xl bg-red-50 text-[#d60c0c] flex items-center justify-center mb-3">
-          <i class="fa-solid fa-magnifying-glass text-base"></i>
-        </div>
-        <h3 class="font-luxury text-2xl font-bold text-[#122333]">No Designs Found</h3>
-        <p class="text-xs text-slate-500 mt-1">Try searching a code like <strong>#52</strong> or browse all gifts.</p>
-        <button type="button" onclick="resetSearch()" class="mt-4 px-5 py-2.5 bg-[#122333] text-white text-xs font-bold rounded-full cursor-pointer">
-          View All Gifts
-        </button>
-      </div>
-    `;
-    if (pager) pager.classList.add('hidden');
-    return;
-  }
-
-  grid.innerHTML = visible.map((p) => {
+  grid.innerHTML = filtered.map((p) => {
     const isFav = state.favorites.includes(p.id);
-    const directMsg = `Hello ${BRAND_NAME}! I want to order *${p.title}* (Code: ${p.code}). Please share size & pricing details.`;
+    const photoUrl = getPublicImageUrl(p.image);
+    const directMsg = [
+      `Hello ${BRAND_NAME}!`,
+      `I want to order this gift design:`,
+      `• Design: ${p.title} (Code: ${p.code})`,
+      `• Photo Link: ${photoUrl}`,
+      `Please share size & pricing details.`
+    ].join('\n');
     return `
       <article class="gb-card rounded-2xl overflow-hidden flex flex-col">
         <div class="relative aspect-[4/5] bg-slate-100 overflow-hidden cursor-pointer" onclick="openProductSheet(${p.id})">
@@ -267,49 +251,11 @@ function renderCatalog() {
       </article>
     `;
   }).join('');
-
-  if (pager) {
-    if (visible.length < filtered.length) {
-      pager.classList.remove('hidden');
-      const rem = filtered.length - visible.length;
-      if (loadBtn) loadBtn.textContent = `Load ${Math.min(20, rem)} More`;
-      if (allBtn) allBtn.textContent = `View All (${filtered.length})`;
-    } else {
-      pager.classList.add('hidden');
-    }
-  }
 }
 
 function selectCategory(catId) {
   state.activeCategory = catId;
-  state.visibleCount = 20;
   renderCategories();
-  renderCatalog();
-}
-
-function handleSearch(val) {
-  state.searchQuery = val;
-  state.visibleCount = 20;
-  renderCatalog();
-}
-
-function resetSearch() {
-  state.activeCategory = 'all';
-  state.searchQuery = '';
-  state.visibleCount = 20;
-  const input = document.getElementById('mobile-search');
-  if (input) input.value = '';
-  renderCategories();
-  renderCatalog();
-}
-
-function loadMore() {
-  state.visibleCount += 20;
-  renderCatalog();
-}
-
-function showAll() {
-  state.visibleCount = PRODUCTS.length;
   renderCatalog();
 }
 
@@ -496,7 +442,9 @@ function checkoutCartWhatsApp() {
   if (state.cart.length === 0) return;
   const lines = [`Hello ${BRAND_NAME}! I want to order these custom gifts:`];
   state.cart.forEach((item, i) => {
+    const photoUrl = getPublicImageUrl(item.image);
     lines.push(`${i + 1}. ${item.title} (${item.code}) — ${item.size}, ${item.finish} × ${item.qty}${item.note ? ` [Note: ${item.note}]` : ''}`);
+    lines.push(`   Photo Link: ${photoUrl}`);
   });
   lines.push(`Please share pricing & next steps.`);
   window.open(waUrl(lines.join('\n')), '_blank', 'noopener,noreferrer');
@@ -616,10 +564,12 @@ function sheetOrderWhatsApp() {
   if (!state.modalProduct) return;
   const p = state.modalProduct;
   const note = document.getElementById('sheet-note').value.trim();
+  const photoUrl = getPublicImageUrl(p.image);
   const lines = [
     `Hello ${BRAND_NAME}!`,
     `I want to order this custom gift:`,
     `• Design: ${p.title} (${p.code})`,
+    `• Photo Link: ${photoUrl}`,
     `• Frame Size: ${state.modalSize}`,
     `• Finish: ${state.modalFinish}`,
     `• Quantity: ${state.modalQty}`

@@ -27,7 +27,7 @@
   <div class="mobile-app-shell relative w-full max-w-[430px] h-[100dvh] sm:h-[860px] sm:max-h-[92vh] sm:rounded-[36px] sm:shadow-[0_32px_90px_rgba(0,0,0,0.72)] sm:border sm:border-white/15 overflow-hidden flex flex-col">
 
     <!-- STICKY PURE WHITE HEADER (Seamlessly Matches Uploaded Logo) -->
-    <header class="bg-white px-4 pt-3 pb-3 shrink-0 z-30 border-b border-slate-200/80 shadow-[0_4px_18px_-12px_rgba(18,35,51,0.18)]">
+    <header class="bg-white px-4 py-3 shrink-0 z-30 border-b border-slate-200/80 shadow-[0_4px_18px_-12px_rgba(18,35,51,0.18)]">
       <div class="flex items-center justify-between gap-2">
         <!-- Uploaded Brand Logo -->
         <button type="button" onclick="scrollToTop()" class="flex items-center cursor-pointer focus:outline-none">
@@ -49,20 +49,6 @@
           <a href="tel:+919625891997" aria-label="Call +91 96258 91997" class="w-9 h-9 rounded-full bg-[#122333] hover:bg-[#1c354c] text-white flex items-center justify-center shadow-sm transition">
             <i class="fa-solid fa-phone text-xs"></i>
           </a>
-        </div>
-      </div>
-
-      <!-- Compact Luxury Search Bar -->
-      <div class="mt-2.5">
-        <div class="relative">
-          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
-          <input
-            id="mobile-search"
-            type="search"
-            oninput="handleSearch(this.value)"
-            placeholder="Search code (#52), oil painting, merge..."
-            class="w-full bg-slate-100 focus:bg-white text-[#122333] placeholder-slate-400 text-xs py-2.5 pl-9 pr-3.5 rounded-full border border-transparent focus:border-[#d60c0c]/60 focus:outline-none transition"
-          />
         </div>
       </div>
     </header>
@@ -121,19 +107,9 @@
           <!-- Populated by app.js -->
         </div>
 
-        <!-- 2-COLUMN MOBILE LUXURY PRODUCT GRID -->
+        <!-- 2-COLUMN MOBILE LUXURY PRODUCT GRID (All Designs Shown Together) -->
         <div id="catalog-grid" class="grid grid-cols-2 gap-3">
           <!-- Populated by app.js -->
-        </div>
-
-        <!-- LOAD MORE / VIEW ALL CONTROLS -->
-        <div id="catalog-pager" class="pt-1 pb-2 flex items-center justify-center gap-2.5">
-          <button id="btn-load-more" type="button" onclick="loadMore()" class="flex-1 py-3 rounded-2xl bg-[#122333] hover:bg-[#1a3147] text-white text-xs font-bold shadow-md active:scale-95 transition cursor-pointer">
-            Load 20 More
-          </button>
-          <button id="btn-show-all" type="button" onclick="showAll()" class="py-3 px-4 rounded-2xl bg-white border border-slate-300 text-[#122333] text-xs font-bold active:scale-95 transition cursor-pointer">
-            View All (94)
-          </button>
         </div>
 
         <!-- COMPACT LUXURY NAVY FOOTER -->
@@ -151,15 +127,15 @@
       </div>
     </main>
 
-    <!-- SIDE FLOATING RED WHATSAPP ICON -->
+    <!-- SIDE FLOATING RED WHATSAPP ICON (Elevated Right Side) -->
     <a
-      href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20want%20to%20order%20a%20luxury%20custom%20gift."
+      href="https://wa.me/919625891997?text=Hello%20GiftBasket!%20I%20want%20to%20order%20a%20luxury%20custom%20gift.%0AWebsite%3A%20https%3A%2F%2Fsandeepsah70.github.io%2Fgifts%2F"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Order on WhatsApp +91 96258 91997"
-      class="red-wa-fab absolute right-3.5 bottom-5 z-40 w-14 h-14 rounded-full text-white flex items-center justify-center active:scale-90 transition"
+      class="red-wa-fab fixed sm:absolute right-3.5 bottom-24 z-40 w-[54px] h-[54px] rounded-full text-white flex items-center justify-center border-2 border-white/90 active:scale-90 transition"
     >
-      <i class="fa-brands fa-whatsapp text-[28px]"></i>
+      <i class="fa-brands fa-whatsapp text-[28px] leading-none"></i>
     </a>
 
     <!-- BOTTOM SHEET: PRODUCT QUICK-VIEW & CUSTOMIZER -->
