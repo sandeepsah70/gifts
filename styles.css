@@ -1,55 +1,51 @@
 /* ==========================================================================
-   Sandeep Art & Gifts Studio — Luxury Custom Portrait & Gift Store Styles
+   GiftBasket — Ultra-Luxury Mobile-First Boutique Styles
+   Palette: Deep Obsidian (#0F0D0C), Champagne Gold (#C9A24B), Pearl Ivory (#FAF7F2)
    ========================================================================== */
 
 :root {
-  --bg-canvas: #faf8f5;
-  --bg-surface: #ffffff;
-  --bg-warm: #f3ede4;
-  --ink-primary: #1c1917;
-  --ink-secondary: #57534e;
-  --ink-muted: #78716c;
-  --gold-accent: #b8860b;
-  --gold-soft: #d4a64a;
-  --wa-green: #16a34a;
-  --wa-green-hover: #15803d;
-  --border-subtle: rgba(28, 25, 23, 0.09);
+  --obsidian: #0f0d0c;
+  --espresso: #1c1816;
+  --champagne: #c9a24b;
+  --champagne-light: #e5ca87;
+  --ivory: #faf7f2;
+  --surface: #ffffff;
+  --ink: #181412;
+  --ink-muted: #6b625c;
+  --border-gold: rgba(201, 162, 75, 0.28);
+  --border-soft: rgba(24, 20, 18, 0.08);
 }
 
-html {
-  scroll-behavior: smooth;
+* {
+  -webkit-tap-highlight-color: transparent;
 }
 
-body {
-  background-color: var(--bg-canvas);
-  color: var(--ink-primary);
+html, body {
+  margin: 0;
+  padding: 0;
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
-.font-serif-display {
-  font-family: 'Playfair Display', Georgia, serif;
+.font-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
 }
 
-/* Custom sleek scrollbar */
-::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
+/* Ambient luxury outer background when viewed on desktop/tablet */
+.desktop-stage {
+  background:
+    radial-gradient(circle at 20% 15%, rgba(201, 162, 75, 0.16), transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(201, 162, 75, 0.10), transparent 45%),
+    linear-gradient(160deg, #0b0908 0%, #161210 55%, #0e0c0b 100%);
 }
 
-::-webkit-scrollbar-track {
-  background: #f3ede4;
+/* Mobile App Shell */
+.mobile-app-shell {
+  background-color: var(--ivory);
+  color: var(--ink);
 }
 
-::-webkit-scrollbar-thumb {
-  background: #c7bdb0;
-  border-radius: 999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #9f9485;
-}
-
+/* Hide scrollbars on horizontal carousels & app scroller */
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
 }
@@ -59,111 +55,127 @@ body {
   scrollbar-width: none;
 }
 
-/* Subtle luxury gallery backdrop gradient */
-.hero-backdrop {
+/* Luxury Obsidian + Gold Hero Card */
+.luxury-hero-card {
   background:
-    radial-gradient(circle at 12% 18%, rgba(212, 166, 74, 0.14), transparent 42%),
-    radial-gradient(circle at 88% 12%, rgba(22, 163, 74, 0.08), transparent 36%),
-    linear-gradient(180deg, #fbf9f5 0%, #f5efe6 100%);
+    radial-gradient(circle at 88% 14%, rgba(229, 202, 135, 0.22), transparent 44%),
+    radial-gradient(circle at 10% 92%, rgba(201, 162, 75, 0.14), transparent 40%),
+    linear-gradient(145deg, #161210 0%, #0f0d0c 60%, #201812 100%);
+  border: 1px solid rgba(229, 202, 135, 0.26);
+  box-shadow: 0 20px 44px -18px rgba(15, 13, 12, 0.55);
 }
 
-/* Product Card Styling */
-.product-card {
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
-              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+/* Champagne gold gradient text & button */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3deb0 0%, #d4af5a 50%, #f5e4bc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #e5ca87 0%, #c9a24b 55%, #b58b32 100%);
+  color: #14100d;
+  box-shadow: 0 10px 24px -10px rgba(201, 162, 75, 0.65);
+}
+
+.gold-btn:hover {
+  filter: brightness(1.05);
+}
+
+/* Luxury Product Card */
+.gb-card {
+  background: #ffffff;
+  border: 1px solid rgba(24, 20, 18, 0.08);
+  box-shadow: 0 6px 20px -12px rgba(24, 20, 18, 0.16);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.25s ease,
               border-color 0.25s ease;
 }
 
-.product-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 36px -14px rgba(28, 25, 23, 0.14);
-  border-color: rgba(184, 134, 11, 0.35);
+.gb-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(201, 162, 75, 0.45);
+  box-shadow: 0 16px 30px -14px rgba(24, 20, 18, 0.22);
 }
 
-.product-card img {
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+.gb-card img {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.product-card:hover img {
-  transform: scale(1.045);
+.gb-card:hover img {
+  transform: scale(1.04);
 }
 
-/* Frame mat effect for showcase collage */
-.gallery-frame {
-  box-shadow:
-    0 24px 48px -18px rgba(28, 25, 23, 0.25),
-    0 0 0 1px rgba(28, 25, 23, 0.06);
-}
-
-/* Category Filter Pills */
-.filter-pill {
+/* Category Pills */
+.cat-pill {
   transition: all 0.2s ease;
 }
 
-.filter-pill.active {
-  background-color: #1c1917;
-  color: #ffffff;
-  border-color: #1c1917;
-  box-shadow: 0 6px 16px -6px rgba(28, 25, 23, 0.4);
+.cat-pill.active {
+  background: #14110f;
+  color: #f3deb0;
+  border-color: #14110f;
+  box-shadow: 0 8px 18px -8px rgba(20, 17, 15, 0.55);
 }
 
-/* Option buttons inside quick view / builder */
-.option-chip {
+/* Option chips in bottom sheet */
+.sheet-chip {
   transition: all 0.18s ease;
 }
 
-.option-chip.selected {
-  background-color: #1c1917;
-  color: #ffffff;
-  border-color: #1c1917;
+.sheet-chip.selected {
+  background: #14110f;
+  color: #f3deb0;
+  border-color: #c9a24b;
 }
 
-/* Modal & Drawer transitions */
-@keyframes modalFadeIn {
+/* Bottom Navigation Bar */
+.bottom-nav {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(24, 20, 18, 0.08);
+  box-shadow: 0 -10px 30px -14px rgba(15, 13, 12, 0.14);
+}
+
+.nav-tab {
+  color: #8c827b;
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.nav-tab.active {
+  color: #14110f;
+}
+
+.nav-tab.active .nav-indicator {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.nav-indicator {
+  opacity: 0;
+  transform: scaleX(0.3);
+  transition: all 0.22s ease;
+}
+
+/* Bottom Sheet Animation */
+@keyframes sheetSlideUp {
   from {
     opacity: 0;
-    transform: translateY(14px) scale(0.985);
+    transform: translateY(36px);
   }
   to {
     opacity: 1;
-    transform: translateY(0) scale(1);
+    transform: translateY(0);
   }
 }
 
-.animate-modal-in {
-  animation: modalFadeIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+.animate-sheet-up {
+  animation: sheetSlideUp 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-@keyframes slideInRight {
-  from {
-    transform: translateX(100%);
-  }
-  to {
-    transform: translateX(0);
-  }
-}
-
-.animate-drawer-in {
-  animation: slideInRight 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-/* Floating WhatsApp Pulse */
-@keyframes waPulse {
-  0%, 100% {
-    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45);
-  }
-  50% {
-    box-shadow: 0 0 0 12px rgba(22, 163, 74, 0);
-  }
-}
-
-.wa-pulse {
-  animation: waPulse 2.4s infinite;
-}
-
-/* Toast notification */
-.toast-visible {
+/* Toast */
+.toast-show {
   opacity: 1 !important;
   transform: translate(-50%, 0) !important;
-  pointer-events: auto !important;
 }
