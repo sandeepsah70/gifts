@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
   <meta name="theme-color" content="#122333" />
   <title>GiftBasket — Luxury Custom Portraits &amp; Bespoke Gift Frames</title>
   <meta name="description" content="GiftBasket — Luxury custom merge portraits, royal oil paintings & bespoke framed gifts. Order on WhatsApp: +91 96258 91997." />
@@ -18,16 +20,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Custom Logo-Matched Navy & Crimson Styles -->
-  <link rel="stylesheet" href="styles.css" />
+  <!-- Custom Logo-Matched Navy & Crimson Styles (Cache-Busted) -->
+  <link rel="stylesheet" href="styles.css?v=20261205-5" />
 </head>
-<body class="desktop-stage min-h-screen flex items-center justify-center sm:py-5 sm:px-4">
+<body class="desktop-stage min-h-screen flex items-start sm:items-center justify-center sm:py-5 sm:px-4">
 
-  <!-- MOBILE-ONLY LUXURY APP SHELL -->
-  <div class="mobile-app-shell relative w-full max-w-[430px] h-[100dvh] sm:h-[860px] sm:max-h-[92vh] sm:rounded-[36px] sm:shadow-[0_32px_90px_rgba(0,0,0,0.72)] sm:border sm:border-white/15 overflow-hidden flex flex-col">
+  <!-- MOBILE-ONLY LUXURY APP SHELL (Natural scroll on mobile, framed shell on desktop) -->
+  <div class="mobile-app-shell relative w-full max-w-[430px] min-h-screen sm:min-h-0 sm:h-[860px] sm:max-h-[92vh] sm:rounded-[36px] sm:shadow-[0_32px_90px_rgba(0,0,0,0.72)] sm:border sm:border-white/15 sm:overflow-hidden flex flex-col">
 
     <!-- STICKY PURE WHITE HEADER (Seamlessly Matches Uploaded Logo) -->
-    <header class="bg-white px-4 py-3 shrink-0 z-30 border-b border-slate-200/80 shadow-[0_4px_18px_-12px_rgba(18,35,51,0.18)]">
+    <header class="sticky top-0 bg-white px-4 py-3 shrink-0 z-30 border-b border-slate-200/80 shadow-[0_4px_18px_-12px_rgba(18,35,51,0.18)]">
       <div class="flex items-center justify-between gap-2">
         <!-- Uploaded Brand Logo -->
         <button type="button" onclick="scrollToTop()" class="flex items-center cursor-pointer focus:outline-none">
@@ -54,7 +56,7 @@
     </header>
 
     <!-- MAIN SCROLLABLE GALLERY BODY -->
-    <main id="app-scroll" class="flex-1 overflow-y-auto hide-scrollbar pb-10">
+    <main id="app-scroll" class="flex-1 sm:overflow-y-auto hide-scrollbar pb-10">
       <div class="px-3.5 pt-3.5 space-y-4">
 
         <!-- LUXURY NAVY & CRIMSON HERO CARD -->
@@ -139,7 +141,7 @@
     </a>
 
     <!-- BOTTOM SHEET: PRODUCT QUICK-VIEW & CUSTOMIZER -->
-    <div id="product-sheet" class="hidden absolute inset-0 z-50 bg-[#0c1824]/75 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeProductSheet()">
+    <div id="product-sheet" class="hidden fixed sm:absolute inset-0 z-50 bg-[#0c1824]/75 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeProductSheet()">
       <div class="animate-sheet-up bg-white rounded-t-[30px] max-h-[90%] overflow-y-auto hide-scrollbar p-4 pb-5 relative shadow-2xl">
         <div class="w-10 h-1 rounded-full bg-slate-300 mx-auto mb-3"></div>
 
@@ -208,7 +210,7 @@
     </div>
 
     <!-- BOTTOM SHEET: BAG & SAVED FAVORITES -->
-    <div id="list-sheet" class="hidden absolute inset-0 z-50 bg-[#0c1824]/75 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeListSheet()">
+    <div id="list-sheet" class="hidden fixed sm:absolute inset-0 z-50 bg-[#0c1824]/75 backdrop-blur-sm flex flex-col justify-end" onclick="if(event.target === this) closeListSheet()">
       <div class="animate-sheet-up bg-white rounded-t-[30px] max-h-[85%] flex flex-col shadow-2xl overflow-hidden">
         <div class="px-4 pt-3 pb-3 border-b border-slate-200 flex items-center justify-between">
           <h3 id="list-sheet-title" class="font-luxury text-2xl font-bold text-[#122333]">Your Gift Bag</h3>
@@ -222,14 +224,14 @@
     </div>
 
     <!-- APP TOAST -->
-    <div id="app-toast" class="absolute bottom-6 left-1/2 -translate-x-1/2 translate-y-3 opacity-0 pointer-events-none z-50 bg-[#122333] text-white border border-white/15 text-[11px] font-semibold px-4 py-2 rounded-full shadow-xl transition-all duration-200 flex items-center gap-1.5 whitespace-nowrap">
+    <div id="app-toast" class="fixed sm:absolute bottom-6 left-1/2 -translate-x-1/2 translate-y-3 opacity-0 pointer-events-none z-50 bg-[#122333] text-white border border-white/15 text-[11px] font-semibold px-4 py-2 rounded-full shadow-xl transition-all duration-200 flex items-center gap-1.5 whitespace-nowrap">
       <i class="fa-solid fa-circle-check text-[#ff4747]"></i>
       <span id="app-toast-text">Saved</span>
     </div>
 
   </div>
 
-  <!-- App Script -->
-  <script src="app.js"></script>
+  <!-- App Script (Cache-Busted) -->
+  <script src="app.js?v=20261205-5"></script>
 </body>
 </html>

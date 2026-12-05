@@ -187,9 +187,11 @@ function renderCatalog() {
     const photoUrl = getPublicImageUrl(p.image);
     const directMsg = [
       `Hello ${BRAND_NAME}!`,
-      `I want to order this gift design:`,
-      `• Design: ${p.title} (Code: ${p.code})`,
-      `• Photo Link: ${photoUrl}`,
+      `I want to order this painting:`,
+      `Design: ${p.title} (Code: ${p.code})`,
+      `Photo Link:`,
+      `${photoUrl}`,
+      ``,
       `Please share size & pricing details.`
     ].join('\n');
     return `
@@ -198,7 +200,6 @@ function renderCatalog() {
           <img
             src="${p.image}"
             alt="${p.title}"
-            loading="lazy"
             decoding="async"
             class="w-full h-full object-cover object-top"
           />
@@ -260,6 +261,7 @@ function selectCategory(catId) {
 }
 
 function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
   const scroller = document.getElementById('app-scroll');
   if (scroller) scroller.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -567,15 +569,16 @@ function sheetOrderWhatsApp() {
   const photoUrl = getPublicImageUrl(p.image);
   const lines = [
     `Hello ${BRAND_NAME}!`,
-    `I want to order this custom gift:`,
-    `• Design: ${p.title} (${p.code})`,
-    `• Photo Link: ${photoUrl}`,
-    `• Frame Size: ${state.modalSize}`,
-    `• Finish: ${state.modalFinish}`,
-    `• Quantity: ${state.modalQty}`
+    `I want to order this painting:`,
+    `Design: ${p.title} (Code: ${p.code})`,
+    `Photo Link:`,
+    `${photoUrl}`,
+    `Frame Size: ${state.modalSize}`,
+    `Finish: ${state.modalFinish}`,
+    `Quantity: ${state.modalQty}`
   ];
-  if (note) lines.push(`• Gift Note: ${note}`);
-  lines.push(`Please share pricing & next steps.`);
+  if (note) lines.push(`Gift Note: ${note}`);
+  lines.push('', `Please share pricing & next steps.`);
   window.open(waUrl(lines.join('\n')), '_blank', 'noopener,noreferrer');
 }
 
